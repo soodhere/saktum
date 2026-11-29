@@ -129,7 +129,14 @@ table.t td{border-bottom:1px solid var(--line-2);padding:6px 8px 6px 0;vertical-
 .filters select,.filters input[type=search],.filters input[type=number]{font:inherit;font-size:14px;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:6px 8px}
 footer{padding:0 24px 28px;color:var(--ink-2);font-size:13px;max-width:900px}
 </style>
-</head>
+<style>footer.sk-foot{display:block;margin:48px 0 0;padding:28px 18px calc(24px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line,#e3e2ec);background:transparent;color:var(--ink-2,#55556a);font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:left}
+footer.sk-foot .sk-in{max-width:1100px;margin:0 auto;display:flex;gap:32px;justify-content:space-between;flex-wrap:wrap}
+footer.sk-foot .sk-brand{display:flex;flex-direction:column;gap:4px;max-width:300px}footer.sk-foot .sk-brand b{color:var(--ink,#16161d);font-size:16px}
+footer.sk-foot .sk-cols{display:grid;grid-template-columns:repeat(3,minmax(140px,auto));gap:28px}footer.sk-foot h4{margin:0 0 8px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink,#16161d)}
+footer.sk-foot .sk-cols a{display:block;color:var(--ink-2,#55556a);text-decoration:none;padding:3px 0}footer.sk-foot .sk-cols a:hover{color:var(--accent,#5a3fc0)}
+footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
+@media (max-width:640px){footer.sk-foot .sk-cols{grid-template-columns:1fr 1fr}}
+@media print{footer.sk-foot{display:none}}</style></head>
 <body>
 <header class="top">
   <div class="brand">
@@ -1230,5 +1237,5 @@ footer{padding:0 24px 28px;color:var(--ink-2);font-size:13px;max-width:900px}
   renderChapters(); renderSeat(); renderTab();
 })();
 </script>
-</body>
+<footer class="sk-foot"><div class="sk-in"><div class="sk-brand"><b>Saktum</b><span>Trust you can verify, for AI agents and the tools they use.</span></div><nav class="sk-cols" aria-label="Footer"><div><h4>Product</h4><a href="/demo">Demo</a><a href="/industries/legal">Industry demos</a><a href="/guide">Developer guide</a><a href="/verify">Verify it yourself</a></div><div><h4>Trust</h4><a href="/security">Security</a><a href="/report">State of MCP Trust</a><a href="/maturity">Maturity model</a><a href="https://soodhere.github.io/saktum-index/passports/">Passports</a></div><div><h4>Company</h4><a href="/enterprise">Enterprise</a><a href="/story">Story</a><a href="https://github.com/soodhere/saktum-check">GitHub</a><a href="/#start" id="mailLink">Contact</a><a href="/privacy">Privacy</a></div></nav></div><p class="sk-legal">Saktum Check is open source (Apache-2.0). The hosted gateway is in design with partners.</p></footer></body>
 </html>

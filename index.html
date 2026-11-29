@@ -117,7 +117,14 @@ footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--ink-2);f
 .resgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.res{display:flex;flex-direction:column;gap:2px;border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--card);text-decoration:none;color:var(--ink)}.res:hover{border-color:var(--accent)}.res span{font-size:13px;color:var(--ink-2)}
 @media (max-width:900px){.resgrid{grid-template-columns:1fr 1fr}}
 </style>
-</head>
+<style>footer.sk-foot{display:block;margin:48px 0 0;padding:28px 18px calc(24px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line,#e3e2ec);background:transparent;color:var(--ink-2,#55556a);font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:left}
+footer.sk-foot .sk-in{max-width:1100px;margin:0 auto;display:flex;gap:32px;justify-content:space-between;flex-wrap:wrap}
+footer.sk-foot .sk-brand{display:flex;flex-direction:column;gap:4px;max-width:300px}footer.sk-foot .sk-brand b{color:var(--ink,#16161d);font-size:16px}
+footer.sk-foot .sk-cols{display:grid;grid-template-columns:repeat(3,minmax(140px,auto));gap:28px}footer.sk-foot h4{margin:0 0 8px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink,#16161d)}
+footer.sk-foot .sk-cols a{display:block;color:var(--ink-2,#55556a);text-decoration:none;padding:3px 0}footer.sk-foot .sk-cols a:hover{color:var(--accent,#5a3fc0)}
+footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
+@media (max-width:640px){footer.sk-foot .sk-cols{grid-template-columns:1fr 1fr}}
+@media print{footer.sk-foot{display:none}}</style></head>
 <body>
 <header class="nav"><div class="wrap"><a class="logo" href="#top">Saktum</a>
 <nav class="links" aria-label="Main"><a href="/demo">Demo</a><a href="#how">How it works</a><a href="/enterprise">Enterprise</a><a href="#pricing">Pricing</a><a href="/guide">Developers</a></nav>
@@ -340,8 +347,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--ink-2);f
 </div></section>
 </main>
 
-<footer><div class="wrap"><span>Saktum · trust you can verify. Saktum Check is open source; the gateway is in design with partners.</span>
-<span><a href="/guide">Guide</a> · <a href="/report">Report</a> · <a href="/maturity">Maturity model</a> · <a href="https://soodhere.github.io/saktum-index/passports/">Passports</a> · <a href="/demo">Demo</a> · <a href="/story">Story</a> · <a href="https://github.com/soodhere/saktum-check">GitHub</a> · <a id="mailLink" href="#">Contact</a></span></div><p style="margin-top:8px"><a href="/enterprise">Enterprise</a> · <a href="/security">Security</a> · <a href="/privacy">Privacy</a></p></footer>
+<footer class="sk-foot"><div class="sk-in"><div class="sk-brand"><b>Saktum</b><span>Trust you can verify, for AI agents and the tools they use.</span></div><nav class="sk-cols" aria-label="Footer"><div><h4>Product</h4><a href="/demo">Demo</a><a href="/industries/legal">Industry demos</a><a href="/guide">Developer guide</a><a href="/verify">Verify it yourself</a></div><div><h4>Trust</h4><a href="/security">Security</a><a href="/report">State of MCP Trust</a><a href="/maturity">Maturity model</a><a href="https://soodhere.github.io/saktum-index/passports/">Passports</a></div><div><h4>Company</h4><a href="/enterprise">Enterprise</a><a href="/story">Story</a><a href="https://github.com/soodhere/saktum-check">GitHub</a><a href="/#start" id="mailLink">Contact</a><a href="/privacy">Privacy</a></div></nav></div><p class="sk-legal">Saktum Check is open source (Apache-2.0). The hosted gateway is in design with partners.</p></footer>
 
 <script>
 (() => {
