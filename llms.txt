@@ -1,0 +1,12 @@
+# Saktum
+> The boundary layer for AI agents and the tools they call: no code changes, identity chained to accountable people, refusals that steer, and signed evidence counterparties and auditors can verify (Saktum receipts and TRACE records).
+
+- Product: Saktum Check, open source (Apache-2.0): https://github.com/soodhere/saktum-check (npm: saktum)
+- Check a server: npx -y saktum check -- npx -y <package>
+- Draft governance: npx -y saktum draft -- npx -y <package>
+- Govern calls: saktum proxy --mandate agent-mandate.json --enforce --receipts receipts.jsonl -- <server>
+- Local console: saktum console (receipts, outcomes, approvals)
+- Agent-to-agent: saktum a2a-proxy --upstream <peer>
+- Verify evidence: saktum receipts verify receipts.jsonl --trust trusted-keys.json (VERIFIED, INCOMPLETE, UNVERIFIABLE, TAMPERED)
+- Pages: https://saktum.vercel.app/demo, /stories, /check, /industries/legal, /enterprise, /security, /compare, /verify, /guide, /troubleshooting
+- Honest limits: governs only calls through it; software-only evidence until a TEE option; no in-process behaviour monitoring.
