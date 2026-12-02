@@ -69,7 +69,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--ink-2);f
 .gatelabel{text-align:center;margin-top:16px;font:600 12px var(--mono);letter-spacing:.08em;color:var(--ink-2)}
 .persona .demo{font-size:13px;background:var(--soft);border-radius:10px;padding:8px 10px;color:var(--ink)}.persona .demo b{display:block;font-size:11px;letter-spacing:.06em;color:var(--accent)}
 .persona .links2{display:flex;flex-direction:column;gap:4px;margin-top:auto}.persona .links2 a{margin-top:0}
-.road{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative;margin-top:8px}
+.road{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;position:relative;margin-top:8px}
 .road::before{content:"";position:absolute;left:4%;right:4%;top:15px;height:3px;background:var(--line)}
 .ms{position:relative;padding:0 10px;text-align:center}.ms .dot{width:32px;height:32px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:14px;position:relative;z-index:1;border:3px solid var(--bg)}
 .ms.done .dot{background:var(--ok);color:#fff}.ms.now .dot{background:var(--accent);color:#fff;box-shadow:0 0 0 6px var(--accent-2)}.ms.next .dot{background:var(--card);color:var(--accent);border-color:var(--accent)}.ms.later .dot{background:var(--card);color:var(--ink-2);border-color:var(--line)}
@@ -130,7 +130,7 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
 @media print{footer.sk-foot{display:none}}</style></head>
 <body>
 <header class="nav"><div class="wrap"><a class="logo" href="#top">Saktum</a>
-<nav class="links" aria-label="Main"><a href="/demo">Demo</a><a href="/stories">Stories</a><a href="/industries">Industries</a><a href="#lifecycle">How it works</a><a href="/enterprise">Enterprise</a><a href="#pricing">Pricing</a><a href="/guide">Developers</a></nav>
+<nav class="links" aria-label="Main"><a href="/demo">Demo</a><a href="/stories">Stories</a><a href="/industries">Industries</a><a href="/enterprise">Enterprise</a><a href="/security">Security</a><a href="/#pricing">Pricing</a><a href="/report">Census</a><a href="/guide">Developers</a></nav>
 <a class="btn primary small hide-s" href="#start">Get started</a></div></header>
 
 <main id="top">
@@ -267,12 +267,14 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
 <section id="roadmap" class="tight"><div class="wrap">
   <div class="eyebrow">Roadmap</div><h2>Where Saktum is going</h2>
   <div class="road">
-    <div class="ms done"><div class="dot">✓</div><div><div class="when">LIVE</div><h3>The open toolkit</h3><p>Check, draft, govern, approve and prove: proxy, console, signed receipts, TRACE records, passports and the trust ledger.</p></div></div>
-    <div class="ms now"><div class="dot">●</div><div><div class="when">EVERY MONTH</div><h3>The census</h3><p>An open State of MCP Trust report.</p></div></div>
-    <div class="ms next"><div class="dot">3</div><div><div class="when">Q1 2027</div><h3>Enterprise pilots</h3><p>Inventory, policy, evidence, in your environment.</p></div></div>
-    <div class="ms later"><div class="dot">4</div><div><div class="when">MID-2027</div><h3>The Saktum gateway</h3><p>Decisions and receipts on every agent call.</p></div></div>
-    <div class="ms later"><div class="dot">5</div><div><div class="when">2028</div><h3>Trust between companies</h3><p>Agents of different firms, verified both ways.</p></div></div>
+    <div class="ms done"><div class="dot">✓</div><div><div class="when">SHIPPED · v0.18</div><h3>Discover, govern, prove</h3><p>Checks and drafts, the governing proxy, approvals, Cedar, A2A, signed receipts, TRACE records, the console, the census.</p></div></div>
+    <div class="ms now"><div class="dot">●</div><div><div class="when">Q1 2027</div><h3>Design-partner pilots</h3><p>Hardening from real pilots, a real-world case study, the monthly census trend.</p></div></div>
+    <div class="ms next"><div class="dot">3</div><div><div class="when">Q2 2027</div><h3>Paid pilots</h3><p>Team features: shared policies, a multi-user console, approvals by email and Slack, audit-ready evidence.</p></div></div>
+    <div class="ms next"><div class="dot">4</div><div><div class="when">MAY 2027</div><h3>Saktum Check 1.0</h3><p>Stable formats with a compatibility promise and an open conformance suite.</p></div></div>
+    <div class="ms next"><div class="dot">5</div><div><div class="when">MID-2027</div><h3>The hosted gateway</h3><p>Managed governance with SSO and tenancy, and an option to run in secure hardware so even the operator can&rsquo;t forge evidence.</p></div></div>
+    <div class="ms next"><div class="dot">6</div><div><div class="when">2028</div><h3>Trust between companies</h3><p>Agents of different companies working under shared agreements, with Saktum as the neutral record-keeper.</p></div></div>
   </div>
+  <p class="muted" style="font-size:14px;margin-top:10px">Shaped by design partners: what they need moves up.</p>
 </div></section>
 
 
@@ -448,7 +450,7 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
 </div></section>
 </main>
 
-<footer class="sk-foot"><div class="sk-in"><div class="sk-brand"><b>Saktum</b><span>Trust you can verify, for AI agents and the tools they use.</span></div><nav class="sk-cols" aria-label="Footer"><div><h4>Product</h4><a href="/demo">Demo</a><a href="/stories">Stories</a><a href="/check">Check a server</a><a href="/compare">Compare</a><a href="/troubleshooting">Troubleshooting</a><a href="/industries/legal">Industry demos</a><a href="/guide">Developer guide</a><a href="/verify">Verify it yourself</a></div><div><h4>Trust</h4><a href="/security">Security</a><a href="/report">State of MCP Trust</a><a href="/maturity">Maturity model</a><a href="https://soodhere.github.io/saktum-index/passports/">Passports</a></div><div><h4>Company</h4><a href="/enterprise">Enterprise</a><a href="/story">Story</a><a href="https://github.com/soodhere/saktum-check">GitHub</a><a href="/#start" id="mailLink">Contact</a><a href="/privacy">Privacy</a></div></nav></div><p class="sk-legal">Saktum Check is open source (Apache-2.0). The hosted gateway is in design with partners.</p></footer>
+<footer class="sk-foot"><div class="sk-in"><div class="sk-brand"><b>Saktum</b><span>Trust you can verify, for AI agents and the tools they use.</span></div><nav class="sk-cols" aria-label="Footer"><div><h4>Product</h4><a href="/demo">Demo</a><a href="/stories">Stories</a><a href="/check">Check a server</a><a href="/#pricing">Pricing</a><a href="/compare">Compare</a><a href="/troubleshooting">Troubleshooting</a><a href="/industries/legal">Industry demos</a><a href="/guide">Developer guide</a><a href="/verify">Verify it yourself</a></div><div><h4>Trust</h4><a href="/security">Security</a><a href="/report">State of MCP Trust</a><a href="/maturity">Maturity model</a><a href="https://soodhere.github.io/saktum-index/passports/">Passports</a></div><div><h4>Company</h4><a href="/enterprise">Enterprise</a><a href="/story">Story</a><a href="/#roadmap">Roadmap</a><a href="https://github.com/soodhere/saktum-check">GitHub</a><a href="/#start" id="mailLink">Contact</a><a href="/privacy">Privacy</a></div></nav></div><p class="sk-legal">Saktum Check is open source (Apache-2.0). The hosted gateway is in design with partners.</p></footer>
 
 <script>
 (() => {
