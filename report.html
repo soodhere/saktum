@@ -36,6 +36,16 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
 <div class="card"><div class="big">35%</div><div class="sub">declare no danger annotations, so clients can’t warn before risky actions</div></div>
 </div>
 
+<div style="border:1px solid var(--line,#e3e2ec);border-radius:14px;padding:16px 20px;margin:18px 0 8px;background:var(--card,#fff)">
+<b style="font-size:16px">In one minute</b>
+<ul style="margin:8px 0 0 18px;padding:0;line-height:1.6">
+<li><b>The ecosystem works, but isn&rsquo;t ready for autonomous agents.</b> Almost every popular server passes the basics (99.8% earn trust A), yet only about half are agent-ready, and 35% declare no danger annotations, so clients can&rsquo;t warn before a risky action.</li>
+<li><b>Only 24% reach the top of the maturity model,</b> with a verifiable supply chain as well.</li>
+<li><b>Remote servers mostly get sign-in right:</b> 84% of those requiring it follow the specification fully.</li>
+<li><b>For teams running agents:</b> check the servers you depend on, and put risky tools behind approvals. <a href="/check" style="color:var(--accent,#5a3fc0)">Check a server</a></li>
+<li><b>For maintainers:</b> five practical fixes, below. <a href="#fixes" style="color:var(--accent,#5a3fc0)">See the fixes</a></li>
+</ul>
+<p style="margin:10px 0 0;font-size:13.5px;opacity:.8">Next census: January 2027, the first month-over-month trend. Method, ethics and limits are at the end of this report.</p></div>
 <h2>Since November</h2>
 <div class="panel"><p><b>The scope grew, so the headline numbers are not a trend.</b> November assessed the 103 most-used npm servers; December assessed 540 servers (including 26 Python servers) and 381 remote servers, many of them less used. Shares such as the 35% without danger annotations (48% in November) describe different sets of servers.</p>
 <p><b>Like for like:</b> 36 servers were assessed in both months. Of these, 35 kept their level, 1 improved and 0 fell; 14 are agent-ready and 7 reach L5 in both months. One month, before outreach to maintainers, is too short to expect change; the January census will show whether fixes spread.</p>
@@ -79,7 +89,7 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
 <div class="card"><div class="big">43.7%</div><div class="sub">build on an official or common MCP SDK</div></div>
 </div>
 
-<h2>Five fixes for maintainers</h2>
+<h2 id="fixes">Five fixes for maintainers</h2>
 <ol>
 <li><b>Declare danger annotations</b> (<code>readOnlyHint</code>, <code>destructiveHint</code>) on every tool, so clients can ask before an agent deletes something.</li>
 <li><b>Trim tool definitions:</b> every token is paid on every agent turn. Shorten descriptions and drop rarely used tools.</li>
