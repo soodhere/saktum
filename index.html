@@ -140,7 +140,7 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
     <h1>Every agent action checked, approved when risky, and proven.</h1>
     <p class="lede">Saktum sits between AI agents and the tools they use. It checks each action against your rules, asks a person when something is risky, and keeps a signed receipt that anyone, including an auditor or a partner company, can verify for themselves. No code changes. Open source and free to start.</p>
     <div class="ctas"><a class="btn primary" href="#start">Try it in 60 seconds</a><a class="btn" href="/demo">See the demo</a><a class="btn" href="#enterprise">For enterprises</a></div><div class="router" aria-label="Choose your path"><span>I&rsquo;m</span><a href="#why">an investor</a><a href="#enterprise">evaluating for my team</a><a href="/guide">a developer</a></div>
-    <p class="muted" style="margin-top:14px;font-size:14px">v0.18 · listed on the official MCP Registry · evidence verified by the TRACE standard&rsquo;s own tools · Apache-2.0</p>
+    <p class="muted" style="margin-top:14px;font-size:14px">v0.19 · listed on the official MCP Registry · evidence verified by the TRACE standard&rsquo;s own tools · Apache-2.0</p>
   </div>
   <div class="card" aria-label="Saktum console preview" style="padding:0;overflow:hidden">
     <div style="display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:1px solid var(--line);background:var(--soft)"><span style="width:9px;height:9px;border-radius:50%;background:var(--bad)"></span><span style="width:9px;height:9px;border-radius:50%;background:var(--warn)"></span><span style="width:9px;height:9px;border-radius:50%;background:var(--ok)"></span><small class="mono" style="margin-left:8px;color:var(--ink-2)">saktum console · localhost</small></div>
@@ -169,19 +169,20 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
     <div class="card"><b>Proof is becoming mandatory</b><p class="muted">Auditors, regulators and the companies on the other side of an agent&rsquo;s action increasingly ask for records of automated decisions; the EU AI Act requires record-keeping for high-risk AI systems. A log the operator keeps about itself isn&rsquo;t enough.</p></div>
     <div class="card"><b>The standards are forming now</b><p class="muted">The OWASP Top 10 for Agentic Applications (2026) and TRACE, the Linux Foundation&rsquo;s new format for agent evidence, are setting the bar. Saktum maps to OWASP honestly and produces TRACE records that pass TRACE&rsquo;s own verifier.</p></div>
   </div>
-  <div class="strip"><span><b>v0.18</b> live</span><span><b>256</b> automated tests</span><span><b>16</b> releases since November 2026</span><span>Listed on the official <b>MCP Registry</b></span><span><b>2</b> monthly ecosystem censuses</span><span>Open source, <b>Apache-2.0</b></span></div>
+  <div class="strip"><span><b>v0.19</b> live</span><span><b>263</b> automated tests</span><span><b>17</b> releases since November 2026</span><span>Listed on the official <b>MCP Registry</b></span><span><b>2</b> monthly ecosystem censuses</span><span>Open source, <b>Apache-2.0</b></span></div>
   <p class="muted" style="font-size:14px;margin-top:8px">Next: design-partner pilots in Q1 2027. <a href="#enterprise">Become one</a> &middot; <a href="#start">Talk to us</a></p>
 </div></section>
 
 <section id="new" class="tight"><div class="wrap">
-  <div class="eyebrow">New in v0.18</div><h2>Evidence others can check, and a person in the loop when it counts</h2>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px">
+  <div class="eyebrow">New in v0.18 and v0.19</div><h2>Governed in one command, with evidence others can check</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:14px;margin-top:14px">
+    <div class="card"><b>Governed in one command</b><p class="muted"><code>saktum setup</code> finds the MCP servers your client already uses, asks three questions, and rewires it through Saktum, with a backup and one-step undo. Reading stays free; changes wait for you.</p><code>saktum setup</code></div>
     <div class="card"><b>Evidence anyone can verify</b><p class="muted">Sessions export as TRACE records, the new Linux Foundation format for agent evidence, and pass TRACE&rsquo;s own verifier. Verification says plainly whether a signer is trusted.</p><code>receipts trace-record</code></div>
     <div class="card"><b>Approve in one click</b><p class="muted">A local console shows what agents did, what was refused, and what&rsquo;s waiting for you. High-risk actions can need two approvers.</p><code>saktum console</code></div>
     <div class="card"><b>Destructive actions wait</b><p class="muted"><code>DROP TABLE</code>, deletes without a <code>WHERE</code>, and production deletes in Kubernetes go to a person first, automatically. So does sending data out after reading secrets.</p><code>saktum proxy</code></div>
     <div class="card"><b>Agents calling agents</b><p class="muted">Agent-to-agent (A2A) calls get the same checks and signed receipts. Memory changes, prompt drift and misbehaving agents are caught and stopped.</p><code>saktum a2a-proxy</code></div>
   </div>
-  <p class="muted" style="margin-top:10px;font-size:14px">Also new: Cedar policies, a Claude Code plugin, a GitHub Action, an honest OWASP Agentic Top 10 mapping, and about 0.7 ms per governed call. <a href="/compare">How Saktum compares</a> &middot; <a href="/guide">What&rsquo;s in v0.18</a></p>
+  <p class="muted" style="margin-top:10px;font-size:14px">Also new: Cedar policies, a Claude Code plugin, a GitHub Action, an honest OWASP Agentic Top 10 mapping, and about 0.7 ms per governed call. <a href="/compare">How Saktum compares</a> &middot; <a href="/guide">What<a href="/guide">What’s new, step by step</a>rsquo;s new, step by step</a></p>
 </div></section>
 
 
@@ -267,7 +268,7 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
 <section id="roadmap" class="tight"><div class="wrap">
   <div class="eyebrow">Roadmap</div><h2>Where Saktum is going</h2>
   <div class="road">
-    <div class="ms done"><div class="dot">✓</div><div><div class="when">SHIPPED · v0.18</div><h3>Discover, govern, prove</h3><p>Checks and drafts, the governing proxy, approvals, Cedar, A2A, signed receipts, TRACE records, the console, the census.</p></div></div>
+    <div class="ms done"><div class="dot">✓</div><div><div class="when">SHIPPED · v0.19</div><h3>Discover, govern, prove</h3><p>One-command setup, checks and drafts, the governing proxy, approvals, Cedar, A2A, signed receipts, TRACE records, the console, the census.</p></div></div>
     <div class="ms now"><div class="dot">●</div><div><div class="when">Q1 2027</div><h3>Design-partner pilots</h3><p>Hardening from real pilots, a real-world case study, the monthly census trend.</p></div></div>
     <div class="ms next"><div class="dot">3</div><div><div class="when">Q2 2027</div><h3>Paid pilots</h3><p>Team features: shared policies, a multi-user console with an approval inbox, audit-ready evidence.</p></div></div>
     <div class="ms next"><div class="dot">4</div><div><div class="when">MAY 2027</div><h3>Saktum Check 1.0</h3><p>Stable formats with a compatibility promise and an open conformance suite.</p></div></div>

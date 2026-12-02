@@ -2,6 +2,7 @@
 > The boundary layer for AI agents and the tools they call: no code changes, identity chained to accountable people, refusals that steer, and signed evidence counterparties and auditors can verify (Saktum receipts and TRACE records).
 
 - Product: Saktum Check, open source (Apache-2.0): https://github.com/soodhere/saktum-check (npm: saktum)
+- Govern a server your client already uses, in one command: npx -y saktum setup
 - Check a server: npx -y saktum check -- npx -y <package>
 - Draft governance: npx -y saktum draft -- npx -y <package>
 - Govern calls: saktum proxy --mandate agent-mandate.json --enforce --receipts receipts.jsonl -- <server>
