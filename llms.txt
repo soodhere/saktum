@@ -10,3 +10,10 @@
 - Verify evidence: saktum receipts verify receipts.jsonl --trust trusted-keys.json (VERIFIED, INCOMPLETE, UNVERIFIABLE, TAMPERED)
 - Pages: https://saktum.vercel.app/demo, /stories, /check, /industries/legal, /enterprise, /security, /compare, /verify, /guide, /troubleshooting
 - Honest limits: governs only calls through it; software-only evidence until a TEE option; no in-process behaviour monitoring.
+
+## Essays
+- Agents just got hands: https://saktum.vercel.app/essays/agents-just-got-hands (Once AI agents use real tools, the question changes from what they say to what they do. Governance has to move to where the action happens.)
+- Prompts are not controls: https://saktum.vercel.app/essays/prompts-are-not-controls (Telling a model to follow rules is a request, not enforcement. Safety for agents that act needs checks the model cannot talk its way around.)
+- Why your own logs won’t convince anyone: https://saktum.vercel.app/essays/why-your-own-logs-wont-convince-anyone (When an agent acts for one company inside another, a record the operator keeps about itself isn’t enough. Evidence has to be something the other side can check.)
+- What we learned checking 2,404 MCP servers: https://saktum.vercel.app/essays/what-we-learned-checking-2404-mcp-servers (In December we examined the MCP ecosystem agents depend on. The basics are in good shape. Readiness for autonomous agents is not.)
+- Approve the action, not the agent: https://saktum.vercel.app/essays/approve-the-action-not-the-agent (Human oversight works when people approve one specific action at the moment it matters, and when refusals help the agent correct itself.)
