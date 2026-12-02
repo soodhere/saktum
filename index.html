@@ -116,7 +116,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--ink-2);f
 
 .resgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.res{display:flex;flex-direction:column;gap:2px;border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--card);text-decoration:none;color:var(--ink)}.res:hover{border-color:var(--accent)}.res span{font-size:13px;color:var(--ink-2)}
 @media (max-width:900px){.resgrid{grid-template-columns:1fr 1fr}}
-</style>
+/* v0.18 mobile hero */@media (max-width:700px){.hero{padding-left:20px;padding-right:20px}}</style>
 <style>footer.sk-foot{display:block;margin:48px 0 0;padding:28px 18px calc(24px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line,#e3e2ec);background:transparent;color:var(--ink-2,#55556a);font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:left}
 footer.sk-foot .sk-in{max-width:1100px;margin:0 auto;display:flex;gap:32px;justify-content:space-between;flex-wrap:wrap}
 footer.sk-foot .sk-brand{display:flex;flex-direction:column;gap:4px;max-width:300px}footer.sk-foot .sk-brand b{color:var(--ink,#16161d);font-size:16px}
@@ -134,26 +134,48 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
 <div class="wrap hero">
   <div>
     <div class="eyebrow">The trust layer for AI agents</div>
-    <h1>Trust you can verify, for AI agents and the tools they use.</h1>
-    <p class="lede">Govern what agents are allowed to do, and prove what they did: identity, instructions, data, and a signed receipt for every action, even when an agent is tricked. Open source. Free to start. No code changes: Saktum governs every tool call at the boundary, and across companies.</p>
+    <h1>Every agent action checked, approved when risky, and proven.</h1>
+    <p class="lede">Saktum sits between AI agents and the tools they use. It checks each action against your rules, asks a person when something is risky, and keeps a signed receipt that anyone, including an auditor or a partner company, can verify for themselves. No code changes. Open source and free to start.</p>
     <div class="ctas"><a class="btn primary" href="#start">Try it in 60 seconds</a><a class="btn" href="/demo">See the demo</a><a class="btn" href="#enterprise">For enterprises</a></div><div class="democta">See it in 60 seconds: <code>npx saktum demo</code></div>
-    <p class="muted" style="margin-top:14px;font-size:14px">Listed on the official MCP Registry · 2 public ecosystem censuses · Apache-2.0</p>
+    <p class="muted" style="margin-top:14px;font-size:14px">v0.18 · listed on the official MCP Registry · evidence verified by the TRACE standard&rsquo;s own tools · Apache-2.0</p>
   </div>
-  <div class="card" aria-label="Example MCP Server Passport">
-    <div class="row"><div class="seal" style="background:#2e7d32">A</div><div><small class="mono">MCP SERVER PASSPORT</small><div style="font-weight:700;font-size:18px">billing-mcp 2.4.0</div><small>9 tools · protocol 2025-11-25 · ledger entry #12</small></div></div>
-    <div class="chips"><span class="chip ok">Trust A</span><span class="chip ok">Agent readiness A</span><span class="chip">2,140 tokens/turn</span><span class="chip">Signed</span></div>
-    <div class="levels"><div class="lv on">L1</div><div class="lv on">L2</div><div class="lv on">L3</div><div class="lv on">L4</div><div class="lv on">L5</div></div>
-    <div class="tools"><div><code>get_invoice</code><span class="tag r">reads</span></div><div><code>update_contact</code><span class="tag w">changes data</span></div><div><code>refund_payment</code><span class="tag d">can destroy</span></div></div>
-    <small style="display:block;margin-top:10px">Illustrative example. Real passports: <a href="https://soodhere.github.io/saktum-index/passports/">gallery</a>.</small>
+  <div class="card" aria-label="Saktum console preview" style="padding:0;overflow:hidden">
+    <div style="display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:1px solid var(--line);background:var(--soft)"><span style="width:9px;height:9px;border-radius:50%;background:var(--bad)"></span><span style="width:9px;height:9px;border-radius:50%;background:var(--warn)"></span><span style="width:9px;height:9px;border-radius:50%;background:var(--ok)"></span><small class="mono" style="margin-left:8px;color:var(--ink-2)">saktum console · localhost</small></div>
+    <div style="padding:14px">
+      <small class="mono" style="color:var(--ink-2)">PENDING APPROVAL</small>
+      <div style="border:1px solid var(--line);border-radius:10px;padding:10px;margin:6px 0 12px;background:var(--card)">
+        <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap"><div><b>release-bot</b> wants to run <code>query</code></div><span class="tag d">destructive</span></div>
+        <div class="mono" style="font-size:12.5px;margin:6px 0;color:var(--ink-2)">DROP TABLE customers</div>
+        <div style="display:flex;gap:8px;align-items:center"><span class="btn primary" style="padding:5px 12px;font-size:13px;pointer-events:none">Approve</span><small style="color:var(--ink-2)">or let it wait: nothing runs until a person decides</small></div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:left">
+        <div><small style="color:var(--ink-2)">Receipts</small><div style="font-weight:700;color:var(--ok)">VERIFIED</div></div>
+        <div><small style="color:var(--ink-2)">Trust score</small><div style="font-weight:700">812 Proven</div></div>
+        <div><small style="color:var(--ink-2)">Standard</small><div style="font-weight:700">TRACE &#10003;</div></div>
+      </div>
+      <div class="chips" style="margin-top:12px"><span class="chip ok">142 allowed</span><span class="chip">6 refused</span><span class="chip">4 self-corrected</span></div>
+      <small style="display:block;margin-top:10px;color:var(--ink-2)">Illustrative view of <code>saktum console</code>. Try it: <code>npx saktum demo</code>.</small>
+    </div>
   </div>
 </div>
 
+<section id="new" class="tight"><div class="wrap">
+  <div class="eyebrow">New in v0.18</div><h2>Evidence others can check, and a person in the loop when it counts</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px">
+    <div class="card"><b>Evidence anyone can verify</b><p class="muted">Sessions export as TRACE records, the new Linux Foundation format for agent evidence, and pass TRACE&rsquo;s own verifier. Verification says plainly whether a signer is trusted.</p><code>receipts trace-record</code></div>
+    <div class="card"><b>Approve in one click</b><p class="muted">A local console shows what agents did, what was refused, and what&rsquo;s waiting for you. High-risk actions can need two approvers.</p><code>saktum console</code></div>
+    <div class="card"><b>Destructive actions wait</b><p class="muted"><code>DROP TABLE</code>, deletes without a <code>WHERE</code>, and production deletes in Kubernetes go to a person first, automatically. So does sending data out after reading secrets.</p><code>saktum proxy</code></div>
+    <div class="card"><b>Agents calling agents</b><p class="muted">Agent-to-agent (A2A) calls get the same checks and signed receipts. Memory changes, prompt drift and misbehaving agents are caught and stopped.</p><code>saktum a2a-proxy</code></div>
+  </div>
+  <p class="muted" style="margin-top:10px;font-size:14px">Also new: Cedar policies, a Claude Code plugin, a GitHub Action, an honest OWASP Agentic Top 10 mapping, and about 0.7 ms per governed call. <a href="/compare">How Saktum compares</a> &middot; <a href="/guide">What&rsquo;s in v0.18</a></p>
+</div></section>
+
 <section id="lifecycle" class="tight"><div class="wrap">
-  <div class="eyebrow">How it works</div><h2>Every agent action checked at the boundary, and proven. No code changes.</h2>
+  <div class="eyebrow">How it works</div><h2>Discover, govern, prove</h2>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px">
     <div class="card"><b>1 · Discover</b><p class="muted">Check the MCP servers your agents use, and get a governance draft from what their tools actually do, with the evidence for every classification.</p><code>saktum check · saktum draft</code></div>
     <div class="card"><b>2 · Govern</b><p class="muted">Every call decided before it runs: identity chained to accountable people, permissions that follow the person, approvals of exact actions, guidance that steers agents back.</p><code>saktum proxy · mandates · approvals</code></div>
-    <div class="card"><b>3 · Prove</b><p class="muted">A signed receipt for every decision, TRACE records for standards-based tools, countersignatures from counterparties, and checks anyone can run in their own browser.</p><code>receipts · TRACE records · evidence --package · /verify</code></div>
+    <div class="card"><b>3 · Prove</b> <a href="/security#trace" class="chip ok" style="text-decoration:none;margin-left:6px">Verified by TRACE</a><p class="muted">A signed receipt for every decision, TRACE records for standards-based tools, countersignatures from counterparties, and checks anyone can run in their own browser.</p><code>receipts · TRACE records · evidence --package · /verify</code></div>
   </div>
 </div></section>
 
