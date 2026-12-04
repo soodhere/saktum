@@ -10,6 +10,7 @@
 - Local console: saktum console (receipts, outcomes, approvals)
 - Agent-to-agent: saktum a2a-proxy --upstream <peer>
 - Verify evidence: saktum receipts verify receipts.jsonl --trust trusted-keys.json (VERIFIED, INCOMPLETE, UNVERIFIABLE, TAMPERED)
+- Saktum Academy (free four-week course, every command with a practice kit): https://saktum.vercel.app/learn
 - Pages: https://saktum.vercel.app/demo, /stories, /check, /industries/legal, /enterprise, /security, /compare, /verify, /guide, /troubleshooting
 - Honest limits: governs only calls through it; software-only evidence until a TEE option; no in-process behaviour monitoring.
 
