@@ -127,20 +127,71 @@ footer.sk-foot .sk-cols{display:grid;grid-template-columns:repeat(3,minmax(140px
 footer.sk-foot .sk-cols a{display:block;color:var(--ink-2,#55556a);text-decoration:none;padding:3px 0}footer.sk-foot .sk-cols a:hover{color:var(--accent,#5a3fc0)}
 footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
 @media (max-width:640px){footer.sk-foot .sk-cols{grid-template-columns:1fr 1fr}}
-@media print{footer.sk-foot{display:none}}</style></head>
+@media print{footer.sk-foot{display:none}}</style><link rel="stylesheet" href="/assets/site.css"><script src="/assets/site.js" defer></script><style>
+.peel{padding:72px 0}.peel.alt{background:var(--soft)}
+.peel .eyebrow{display:inline-block;margin-bottom:4px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.three .card h3{margin:2px 0 6px;font-size:19px}.three .card p{margin:0;color:var(--ink-2)}
+.layer .k{font:700 12px var(--mono);color:var(--accent);letter-spacing:.06em}
+.layer ul{margin:12px 0 0;padding:0;list-style:none}.layer li{padding:7px 0;border-top:1px solid var(--line)}
+.layer li a{color:var(--ink);font-weight:600;text-decoration:none}.layer li a:hover{color:var(--accent)}.layer li span{display:block;color:var(--ink-2);font-size:14px}
+.seats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.seat{display:flex;gap:12px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-decoration:none;color:var(--ink)}
+.seat:hover{border-color:var(--accent)}.seat .av{flex:none;width:38px;height:38px;border-radius:50%;background:var(--accent-2);color:var(--accent);display:grid;place-items:center;font-weight:800}
+.seat b{display:block}.seat span{color:var(--ink-2);font-size:14px}
+.doors{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.doors a.card{display:block;text-decoration:none;color:var(--ink)}.doors a.card:hover{border-color:var(--accent)}
+.doors code{display:inline-block;margin-top:10px;font:13px var(--mono);background:var(--soft);padding:3px 8px;border-radius:7px}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--accent-2);color:var(--accent)}
+.list2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 28px;margin-top:20px}
+.list2 div b{display:block;margin-bottom:2px}.list2 div span{color:var(--ink-2)}
+.next{display:inline-block;margin-top:18px;font-weight:600;color:var(--accent);text-decoration:none}.next:hover{text-decoration:underline}
+.trustline{margin-top:16px;font-size:14px;color:var(--ink-2)}
+.eco-wrap{margin-top:24px;padding:18px;border:1px solid var(--line);border-radius:20px;background:var(--bg)}
+.caption{max-width:820px;color:var(--ink-2);margin:16px auto 0;text-align:center}
+.jump{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;font-size:14px}.jump span{color:var(--ink-2)}
+.jump a{padding:5px 11px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;background:var(--card)}.jump a:hover{border-color:var(--accent);color:var(--accent)}
+.chapters{position:sticky;top:58px;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.chapters .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:8px;padding-bottom:8px}.chapters .wrap::-webkit-scrollbar{display:none}
+.chapters a{flex:none;padding:5px 11px;border-radius:999px;font-size:13.5px;color:var(--ink-2);text-decoration:none;white-space:nowrap}.chapters a:hover{color:var(--ink);background:var(--soft)}.chapters a.on{color:var(--accent);background:var(--accent-2);font-weight:600}
+main section[id],main div[id]{scroll-margin-top:112px}
+.quote{font-size:clamp(19px,2.2vw,24px);line-height:1.4;max-width:860px;margin:6px 0 0}
+.gates{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}.gates .card{position:relative}.gates .n{font:700 12px var(--mono);color:var(--accent)}.gates h3{margin:4px 0 6px}.gates p{margin:0;color:var(--ink-2)}.gates small{display:block;margin-top:10px;color:var(--ink-2)}
+.insp{margin-top:20px;padding:16px 18px;border-left:3px solid var(--accent);background:var(--card);border-radius:0 12px 12px 0;color:var(--ink-2)}
+.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:22px}.stats div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}.stats b{display:block;font-size:26px;letter-spacing:-.01em}.stats span{color:var(--ink-2);font-size:13.5px}
+.capmap{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}.capmap .card h3{margin:0 0 2px;font-size:17px}.capmap .card p{margin:0 0 10px;color:var(--ink-2);font-size:14px}
+.capmap .k{font:700 11.5px var(--mono);color:var(--accent);letter-spacing:.06em}.caps{display:flex;flex-wrap:wrap;gap:6px}.caps a,.caps span{font-size:13px;padding:4px 9px;border-radius:999px;background:var(--soft);color:var(--ink);text-decoration:none}.caps a:hover{background:var(--accent-2);color:var(--accent)}
+.five{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:22px}.five a.card{display:block;text-decoration:none;color:var(--ink);padding:16px}.five a.card:hover{border-color:var(--accent)}.five h3{font-size:16px;margin:0 0 6px}.five p{margin:0;color:var(--ink-2);font-size:14px}
+.biz{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}.biz ol,.biz ul{margin:8px 0 0;padding-left:20px}.biz li{margin:7px 0;color:var(--ink-2)}.biz li b{color:var(--ink)}
+.north{margin-top:16px;display:inline-block;padding:8px 14px;border-radius:999px;background:var(--accent-2);color:var(--accent);font-weight:700}
+.cite{font-size:.68em;line-height:0;margin-left:2px}.cite a{color:var(--accent);text-decoration:none;font-weight:600}.cite a:hover{text-decoration:underline}
+.evid{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin-top:22px;align-items:start}
+.bars{display:grid;gap:14px}.bar .bl{display:flex;justify-content:space-between;gap:10px;font-size:15px}.bar .bl b{font-size:18px}
+.bar .bt{height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin:6px 0 4px}.bar .bt i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.bar small{color:var(--ink-2);font-size:13px}
+.signals{margin:10px 0 0;padding:0;list-style:none}.signals li{padding:10px 0;border-top:1px solid var(--line);color:var(--ink-2)}.signals li:first-child{border-top:0;padding-top:0}.signals li b{color:var(--ink)}
+.stds{margin-top:22px;font-size:14px;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:6px;align-items:center}.stds b{color:var(--ink);margin-right:4px}
+.stds a{padding:3px 9px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;background:var(--card);font-size:13px}.stds a:hover{border-color:var(--accent);color:var(--accent)}
+.srcs{margin:16px 0 0;padding-left:22px;color:var(--ink-2);font-size:14.5px}.srcs li{margin:8px 0;scroll-margin-top:120px}.srcs li:target{background:var(--accent-2);border-radius:6px}.srcs a{color:var(--accent);word-break:break-word}
+.checkme{margin-top:12px;font-size:14px;color:var(--ink-2)}
+.mkt{margin-top:16px}
+@media (max-width:900px){.evid{grid-template-columns:1fr}}
+@media (max-width:1000px){.stats{grid-template-columns:repeat(3,1fr)}.capmap{grid-template-columns:1fr 1fr}.five{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){.three,.doors,.seats,.gates,.biz{grid-template-columns:1fr}.list2{grid-template-columns:1fr}.peel{padding:52px 0}}
+@media (max-width:620px){.capmap,.five{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
+</style></head>
 <body>
-<header class="nav"><div class="wrap"><a class="logo" href="#top">Saktum</a>
-<nav class="links" aria-label="Main"><a href="/demo">Demo</a><a href="/free">Free tools</a><a href="/stories">Stories</a><a href="/industries">Industries</a><a href="/enterprise">Enterprise</a><a href="/security">Security</a><a href="/#pricing">Pricing</a><a href="/report">Census</a><a href="/essays">Essays</a><a href="/learn">Academy</a><a href="/guide">Developers</a></nav>
-<a class="btn primary small hide-s" href="#start">Get started</a></div></header>
+<!--skx--><div class="skx" role="banner"><div class="skx-in"><a class="skx-logo" href="/"><svg width="22" height="22" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M9 15.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Saktum</a><button class="skx-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="skx-menu"><span></span></button><div class="skx-menu" id="skx-menu" role="navigation" aria-label="Main"><div class="skx-dd"><button class="skx-top" type="button" aria-expanded="false">Products</button><div class="skx-panel"><small>Discover</small><a href="/check"><b>Saktum Check</b><span>Test and grade any MCP server, with fixes</span></a><a href="/assess"><b>Exposure assessment</b><span>See what your team's agents can reach</span></a><a href="/report"><b>MCP Trust Census</b><span>The state of 2,404 public MCP servers, monthly</span></a><small>Govern</small><a href="/repos"><b>Rules for coding agents</b><span>One file every agent in the repository follows</span></a><a href="/enterprise"><b>Gateway and approvals</b><span>Every agent call checked; risky ones wait for a person</span></a><small>Prove</small><a href="/verify"><b>Receipts</b><span>Signed proof of each action, anyone can verify</span></a><a href="https://soodhere.github.io/saktum-index/passports/"><b>Passports and trust ledger</b><span>Public, verifiable trust for MCP servers</span></a></div></div><div class="skx-dd"><button class="skx-top" type="button" aria-expanded="false">Solutions</button><div class="skx-panel"><a href="/enterprise"><b>For enterprises</b><span>Four-week pilot, security review, evidence</span></a><a href="/industries/"><b>By industry</b><span>Legal, finance, health, retail and more</span></a><a href="/security"><b>Security</b><span>Threat model, architecture, how we keep keys safe</span></a><a href="/partners"><b>For security partners</b><span>Run branded assessments for clients</span></a><a href="/stories"><b>Stories</b><span>What goes wrong with agents, and what stops it</span></a></div></div><div class="skx-dd"><button class="skx-top" type="button" aria-expanded="false">Developers</button><div class="skx-panel"><a href="/free"><b>Free tools</b><span>Three things you can do in one minute</span></a><a href="/guide"><b>Developer guide</b><span>Install, every command, CI</span></a><a href="/learn"><b>Saktum Academy</b><span>17 short lessons, hands on</span></a><a href="/servers"><b>Safe server settings</b><span>What to allow for 22 popular servers</span></a><a href="https://github.com/soodhere/saktum-check"><b>GitHub</b><span>Open source, Apache-2.0</span></a></div></div><div class="skx-dd"><button class="skx-top" type="button" aria-expanded="false">Resources</button><div class="skx-panel"><a href="/#vision"><b>The vision</b><span>The witness for every agent action</span></a><a href="/depth"><b>Saktum in depth</b><span>Board questions, security gaps, economics, marketplace</span></a><a href="/story"><b>The story in six scenes</b><span>AI that acts for us, made safe</span></a><a href="/essays/"><b>Essays</b><span>Ideas behind agent trust</span></a><a href="https://soodhere.github.io/saktum-index/adoption/"><b>Open numbers</b><span>Public signals of use, weekly</span></a><a href="https://soodhere.github.io/saktum-index/exposure/"><b>State of agent exposure</b><span>What agents on real machines can reach</span></a><a href="/compare"><b>How Saktum compares</b><span>Against other agent-security approaches</span></a><a href="/trust"><b>Security questionnaire</b><span>Pre-answered for vendor reviews</span></a></div></div><a class="skx-link" href="/#pricing">Pricing</a><span class="skx-sp"></span><a class="skx-btn" href="/demo">Demo</a><a class="skx-btn skx-pri" href="/free">Try free</a></div></div></div><!--/skx-->
 
 <main id="top">
 <div class="wrap hero">
   <div>
-    <div class="eyebrow">The trust layer for AI agents</div>
+    <div class="eyebrow">Trust for the agent economy</div>
     <h1>Every agent action checked, approved when risky, and proven.</h1>
-    <p class="lede">Saktum sits between AI agents and the tools they use. It checks each action against your rules, asks a person when something is risky, and keeps a signed receipt that anyone, including an auditor or a partner company, can verify for themselves. No code changes. Open source and free to start.</p>
-    <div class="ctas"><a class="btn primary" href="#start">Try it in 60 seconds</a><a class="btn" href="/demo">See the demo</a><a class="btn" href="#enterprise">For enterprises</a></div><div class="router" aria-label="Choose your path"><span>I&rsquo;m</span><a href="#why">an investor</a><a href="#enterprise">evaluating for my team</a><a href="/guide">a developer</a><a href="/learn">learning Saktum</a><a href="/free">trying it free</a><a href="/partners">a security partner</a></div>
-    <p class="muted" style="margin-top:14px;font-size:14px">v0.21 · listed on the official MCP Registry · evidence verified by the TRACE standard&rsquo;s own tools · Apache-2.0</p>
+    <p class="lede">AI agents now call tools, change data and spend money for people and companies. Saktum sits between the agents and their tools: it checks each action against the rules, asks a person when something is risky, and keeps proof anyone can verify.</p>
+    <div class="ctas"><a class="btn primary" href="/demo">See it in 3 minutes</a><a class="btn" href="/free">Try it free</a></div>
+    <div class="jump"><span>Jump to what you care about:</span><a href="#vision">Investor</a><a href="#partners">Partner</a><a href="#how">Running agents</a><a href="#try">Tool maker</a><a href="#developers">Developer</a></div>
+    <p class="trustline">Open source (Apache-2.0) · v0.21 on npm and the official MCP Registry · 298 automated tests · no telemetry · <a href="#sources">every number sourced</a></p>
   </div>
   <div class="card" aria-label="Saktum console preview" style="padding:0;overflow:hidden">
     <div style="display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:1px solid var(--line);background:var(--soft)"><span style="width:9px;height:9px;border-radius:50%;background:var(--bad)"></span><span style="width:9px;height:9px;border-radius:50%;background:var(--warn)"></span><span style="width:9px;height:9px;border-radius:50%;background:var(--ok)"></span><small class="mono" style="margin-left:8px;color:var(--ink-2)">saktum console · localhost</small></div>
@@ -151,40 +202,192 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
         <div class="mono" style="font-size:12.5px;margin:6px 0;color:var(--ink-2)">DROP TABLE customers</div>
         <div style="display:flex;gap:8px;align-items:center"><span class="btn primary" style="padding:5px 12px;font-size:13px;pointer-events:none">Approve</span><small style="color:var(--ink-2)">or let it wait: nothing runs until a person decides</small></div>
       </div>
-      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:left">
-        <div><small style="color:var(--ink-2)">Receipts</small><div style="font-weight:700;color:var(--ok)">VERIFIED</div></div>
-        <div><small style="color:var(--ink-2)">Trust score</small><div style="font-weight:700">812 Proven</div></div>
-        <div><small style="color:var(--ink-2)">Standard</small><div style="font-weight:700">TRACE &#10003;</div></div>
-      </div>
-      <div class="chips" style="margin-top:12px"><span class="chip ok">142 allowed</span><span class="chip">6 refused</span><span class="chip">4 self-corrected</span></div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:left"><div><small style="color:var(--ink-2)">Today</small><div style="font-weight:700">142 actions</div></div><div><small style="color:var(--ink-2)">Stopped by rules</small><div style="font-weight:700">6</div></div><div><small style="color:var(--ink-2)">Proof</small><div style="font-weight:700;color:var(--ok)">Signed &#10003;</div></div></div><div class="chips" style="margin-top:12px"><span class="chip ok">every action has a signed receipt</span><span class="chip">anyone can verify it</span></div>
       <small style="display:block;margin-top:10px;color:var(--ink-2)">Illustrative view of <code>saktum console</code>. Try it: <code>npx saktum demo</code>.</small>
     </div>
   </div>
 </div>
 
-<section id="why" class="tight"><div class="wrap">
-  <div class="eyebrow">Why now</div><h2>Agents just got hands. Nobody can prove what they did with them.</h2>
-  <div class="trio">
-    <div class="card"><b>Agents now act, not just answer</b><p class="muted">The Model Context Protocol lets any agent use real tools: email, payments, code, databases. Our December census found 2,404 public MCP server packages, and only about half of the servers we assessed were ready for agents to use safely.</p></div>
-    <div class="card"><b>Proof is becoming mandatory</b><p class="muted">Auditors, regulators and the companies on the other side of an agent&rsquo;s action increasingly ask for records of automated decisions; the EU AI Act requires record-keeping for high-risk AI systems. A log the operator keeps about itself isn&rsquo;t enough.</p></div>
-    <div class="card"><b>The standards are forming now</b><p class="muted">The OWASP Top 10 for Agentic Applications (2026) and TRACE, the Linux Foundation&rsquo;s new format for agent evidence, are setting the bar. Saktum maps to OWASP honestly and produces TRACE records that pass TRACE&rsquo;s own verifier.</p></div>
+<nav class="chapters" aria-label="On this page"><div class="wrap"><a href="#vision">Vision</a><a href="#why">Why now</a><a href="#picture">Ecosystem</a><a href="#how">How it works</a><a href="#built">What's built</a><a href="#seats">See it</a><a href="#try">Try it</a><a href="#partners">Partners</a><a href="#business">Business</a><a href="#roadmap">Roadmap</a><a href="#sources">Sources</a><a href="#start">Contact</a></div></nav>
+
+<section class="peel" id="vision"><div class="wrap">
+  <div class="eyebrow">The vision</div><h2>The witness for every agent action</h2>
+  <p class="quote">Saktum joins the Sanskrit <i>sakshi</i>, a witness, and the Latin <i>factum</i>, a deed: a witnessed deed. That is what every Saktum receipt is.</p>
+  <p class="sub" style="margin-top:14px">Our vision is an agent economy people can rely on: AI agents and the services they use find each other, trust each other and do business, with every agent accountable to a person or company, every tool proven, and every action governed and witnessed.</p>
+  <h3 style="margin:26px 0 0;font-size:19px">Trust is decided at three gates. Saktum works at all three.</h3>
+  <div class="gates">
+    <div class="card"><div class="n">BUILD</div><h3>Before a tool ships</h3><p>Tested, graded and fixed in CI, so tool makers ship servers agents can use safely.</p><small>Saktum Check · GitHub Action · lint</small></div>
+    <div class="card"><div class="n">BUY</div><h3>Before a team adopts it</h3><p>Passports, a public trust ledger and evidence that procurement and security can check themselves.</p><small>Passports · trust ledger · questionnaire</small></div>
+    <div class="card"><div class="n">RUN</div><h3>On every call</h3><p>Identity, rules, a person's approval when it is risky, and a signed receipt both sides can verify.</p><small>Proxy · gateway · rules · receipts</small></div>
   </div>
-  <div class="strip"><span><b>v0.21</b> live</span><span><b>298</b> automated tests</span><span><b>19</b> releases since November 2026</span><span>Listed on the official <b>MCP Registry</b></span><span><b>2</b> monthly ecosystem censuses</span><span>Open source, <b>Apache-2.0</b></span></div>
-  <p class="muted" style="font-size:14px;margin-top:8px">Next: design-partner pilots in Q1 2027. <a href="#enterprise">Become one</a> &middot; <a href="#start">Talk to us</a></p>
+  <p class="insp"><b style="color:var(--ink)">What inspires us.</b> The padlock made the web safe enough for commerce: a simple signal, backed by proof anyone could check. Postman made APIs something every developer could pick up in a minute. Saktum aims to do both for agents: a trust signal people rely on, and tools developers enjoy using.</p>
 </div></section>
 
-<section id="new" class="tight"><div class="wrap">
-  <div class="eyebrow">New in v0.21 · free, in one minute</div><h2>See your exposure, put rules on coding agents, and show what agents did</h2>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:14px;margin-top:14px">
-    <div class="card"><b>See what your agents can reach</b><p class="muted">A passive assessment of every agent client on a machine, merged across a team into one page for the CISO. Nothing is started, called or uploaded. <a href="/assess-sample.html">Sample</a></p><code>saktum exposure</code></div>
-    <div class="card"><b>Rules for coding agents</b><p class="muted">One file in the repository blocks force pushes, dropped tables and leaked secrets, and asks before deploys, for everyone on the team. <a href="/repos">How it works</a></p><code>saktum rules init</code></div>
-    <div class="card"><b>Work receipts on pull requests</b><p class="muted">Every agent decision is signed. Reviewers see what the agent did, what was blocked, and proof nothing was edited afterwards.</p><code>receipts pr-summary</code></div>
-    <div class="card"><b>Safe settings for popular servers</b><p class="muted">Which tools to allow and which should ask first, for ten widely used MCP servers, with configuration to copy. <a href="/servers">Browse</a></p><code>saktum setup</code></div>
-    <div class="card"><b>Evidence for audit tools</b><p class="muted">One CSV row per control (SOC 2, ISO 27001 and 42001, NIST AI RMF, EU AI Act) for your GRC tool. A <a href="/trust">pre-answered security questionnaire</a> too.</p><code>evidence --grc</code></div>
+<section class="peel alt" id="why"><div class="wrap">
+  <div class="eyebrow">Why now</div><h2>Agents just got hands. Nobody can prove what they did with them.</h2>
+  <div class="three">
+    <div class="card"><h3>Agents act</h3><p>Through the Model Context Protocol<sup class="cite"><a href="#src-mcp" aria-label="Source 3">[3]</a></sup>, one agent can read a database, email customers and push code. On npm alone, 12,591 packages are tagged as MCP servers<sup class="cite"><a href="#src-census" aria-label="Source 1">[1]</a></sup>.</p></div>
+    <div class="card"><h3>Mistakes are real</h3><p>In July 2025 an AI coding agent deleted a company's production database during a code freeze, as its founder reported publicly. Private data, untrusted content and a way to send data out add up to the “lethal trifecta”<sup class="cite"><a href="#src-trifecta" aria-label="Source 4">[4]</a></sup>.</p></div>
+    <div class="card"><h3>Logs are not proof</h3><p>After an incident, nobody can show what the agent was allowed to do, who approved it, or that the record was not changed. A log the agent's own system wrote is its own testimony.</p></div>
   </div>
-  <p class="muted" style="margin-top:10px;font-size:14px">Since v0.18: one-command setup, a self-hosted gateway for many agents, two-person approvals, policy simulation, least privilege learned from real usage, identity-provider users in receipts, Slack approval requests, Cedar policies, TRACE evidence records, agent-to-agent governance, and about 0.7 ms per governed call. Consultancies can run assessments under their own name: <a href="/partners">partner kit</a> &middot; <a href="/council">design-partner council</a> &middot; <a href="/compare">how Saktum compares</a></p>
+  <div class="evid">
+    <div class="card"><h3 style="margin:0 0 4px;font-size:18px">What we measured in the open</h3><p class="muted" style="margin:0 0 16px;font-size:14px">MCP Trust Census, December 2026: passive checks, no tool called, aggregate data published.</p>
+      <div class="bars"><div class="bar"><div class="bl"><span>can change or delete data</span><b>60.9%</b></div><div class="bt"><i style="width:60.9%"></i></div><small>of 540 servers assessed in depth <sup class="cite"><a href="#src-census" aria-label="Source 1">[1]</a></sup></small></div><div class="bar"><div class="bl"><span>reach the network</span><b>50.4%</b></div><div class="bt"><i style="width:50.4%"></i></div><small>of 540 servers assessed in depth <sup class="cite"><a href="#src-census" aria-label="Source 1">[1]</a></sup></small></div><div class="bar"><div class="bl"><span>cannot prove which source built the package</span><b>39.7%</b></div><div class="bt"><i style="width:39.7%"></i></div><small>of 2,404 npm packages: no npm provenance <sup class="cite"><a href="#src-census" aria-label="Source 1">[1]</a></sup></small></div><div class="bar"><div class="bl"><span>do not mark which tools are dangerous</span><b>35.0%</b></div><div class="bt"><i style="width:35.0%"></i></div><small>of 540 servers: no danger annotations, so a client cannot know to ask first <sup class="cite"><a href="#src-census" aria-label="Source 1">[1]</a></sup></small></div></div>
+      <a class="next" href="/report">Read the census and its method →</a></div>
+    <div class="card"><h3 style="margin:0 0 4px;font-size:18px">What the market is saying</h3>
+      <ul class="signals">
+        <li><b>Agents are coming to business software.</b> Gartner expects 33% of enterprise software applications to include agentic AI by 2028, up from less than 1% in 2024<sup class="cite"><a href="#src-gartner33" aria-label="Source 6">[6]</a></sup>.</li>
+        <li><b>Risk controls decide which projects survive.</b> Gartner predicts over 40% of agentic AI projects will be cancelled by the end of 2027, naming inadequate risk controls among the causes<sup class="cite"><a href="#src-gartner40" aria-label="Source 5">[5]</a></sup>.</li>
+        <li><b>The bar is being written now.</b> OWASP published a Top 10 for Agentic Applications for 2026<sup class="cite"><a href="#src-owasp" aria-label="Source 7">[7]</a></sup>; the EU AI Act, NIST AI RMF and ISO/IEC 42001 ask for records and oversight<sup class="cite"><a href="#src-gov" aria-label="Source 11">[11]</a></sup>.</li>
+        <li><b>The platforms agree it matters,</b> and each governs agents inside its own walls: Amazon Bedrock AgentCore, Microsoft Entra Agent ID<sup class="cite"><a href="#src-platforms" aria-label="Source 12">[12]</a></sup>. Agents cross those walls; trust has to as well.</li>
+      </ul></div>
+  </div>
 </div></section>
-<section id="open-data" class="tight"><div class="wrap">
+
+<section class="peel" id="picture"><div class="wrap">
+  <div class="eyebrow">The whole ecosystem, in one picture</div><h2>A trust layer between the tools and the agents</h2>
+  <p class="sub">Trust has to work for everyone at once: the people who make tools, the teams who run agents, and those who check them both.</p>
+  <div class="eco-wrap"><style>
+.eco{width:100%;height:auto;display:block}
+.eco .bx{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.eco .core{fill:var(--accent-2);stroke:var(--accent);stroke-width:2}
+.eco .band{fill:var(--card);stroke:var(--line);stroke-width:1}
+.eco .ey{fill:var(--accent);font:700 11.5px Inter,system-ui,sans-serif;letter-spacing:.08em}
+.eco .t{fill:var(--ink);font:700 17px Inter,system-ui,sans-serif}
+.eco .t2{fill:var(--ink);font:800 22px Inter,system-ui,sans-serif}
+.eco .s{fill:var(--ink-2);font:13px Inter,system-ui,sans-serif}
+.eco .p{fill:var(--ink);font:600 13.5px Inter,system-ui,sans-serif}
+.eco .pr{fill:var(--ink-2);font:12.5px Inter,system-ui,sans-serif}
+.eco .chip{fill:var(--soft);stroke:none}
+.eco .ct{fill:var(--ink);font:600 12.5px Inter,system-ui,sans-serif}
+.eco .ar{stroke:var(--accent);stroke-width:2.2;fill:none}
+.eco .lb{fill:var(--accent);font:600 12.5px Inter,system-ui,sans-serif}
+.eco .lbg{fill:var(--bg)}
+.eco .dot{fill:var(--accent)}
+.eco-wide{display:block}.eco-tall{display:none}
+@media (max-width:760px){.eco-wide{display:none}.eco-tall{display:block}}
+</style><svg class="eco eco-wide" viewBox="0 0 1100 660" role="img" aria-labelledby="ecoT ecoD"><title id="ecoT">The Saktum ecosystem</title><desc id="ecoD">Tool makers on the supply side, teams running agents on the demand side, and auditors, researchers, partners and standards in the ecosystem, all connected through Saktum, which discovers, governs and proves every agent action.</desc><defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker></defs><rect class="bx" x="20" y="70" width="240" height="330" rx="16"/><text x="40" y="100" class="ey" text-anchor="start">SUPPLY</text><text x="40" y="124" class="t" text-anchor="start">Tool makers</text><text x="40" y="146" class="s" text-anchor="start">build the MCP servers</text><text x="40" y="164" class="s" text-anchor="start">agents use</text><circle class="dot" cx="45" cy="196" r="4"/><text x="56" y="200"><tspan class="p">Maya</tspan><tspan class="pr" dx="6">publishes a server</tspan></text><rect class="chip" x="40" y="226" width="160" height="24" rx="12"/><text x="120.0" y="242.5" class="ct" text-anchor="middle">Check: grade and fix</text><rect class="chip" x="40" y="256" width="181" height="24" rx="12"/><text x="130.5" y="272.5" class="ct" text-anchor="middle">Passport: publish proof</text><text x="40" y="330" class="s" text-anchor="start">Gets: more users, because</text><text x="40" y="348" class="s" text-anchor="start">buyers can see the tool</text><text x="40" y="366" class="s" text-anchor="start">is safe</text><rect class="core" x="370" y="30" width="360" height="400" rx="20"/><text x="550" y="64" class="t2" text-anchor="middle">Saktum</text><text x="550" y="84" class="s" text-anchor="middle">the trust layer between tools and agents</text><rect class="band" x="388" y="102" width="324" height="94" rx="12"/><text x="402" y="124" class="ey" text-anchor="start">DISCOVER</text><text x="402" y="142" class="pr" text-anchor="start">What can agents reach? Which tools to trust?</text><rect class="chip" x="402" y="156" width="53" height="24" rx="12"/><text x="428.5" y="172.5" class="ct" text-anchor="middle">Check</text><rect class="chip" x="461" y="156" width="74" height="24" rx="12"/><text x="498.0" y="172.5" class="ct" text-anchor="middle">Exposure</text><rect class="chip" x="541" y="156" width="60" height="24" rx="12"/><text x="571.0" y="172.5" class="ct" text-anchor="middle">Census</text><rect class="band" x="388" y="208" width="324" height="94" rx="12"/><text x="402" y="230" class="ey" text-anchor="start">GOVERN</text><text x="402" y="248" class="pr" text-anchor="start">Checked before it runs; risky waits for a person</text><rect class="chip" x="402" y="262" width="53" height="24" rx="12"/><text x="428.5" y="278.5" class="ct" text-anchor="middle">Rules</text><rect class="chip" x="461" y="262" width="67" height="24" rx="12"/><text x="494.5" y="278.5" class="ct" text-anchor="middle">Gateway</text><rect class="chip" x="534" y="262" width="81" height="24" rx="12"/><text x="574.5" y="278.5" class="ct" text-anchor="middle">Approvals</text><rect class="band" x="388" y="314" width="324" height="94" rx="12"/><text x="402" y="336" class="ey" text-anchor="start">PROVE</text><text x="402" y="354" class="pr" text-anchor="start">Signed proof anyone can verify</text><rect class="chip" x="402" y="368" width="74" height="24" rx="12"/><text x="439.0" y="384.5" class="ct" text-anchor="middle">Receipts</text><rect class="chip" x="482" y="368" width="81" height="24" rx="12"/><text x="522.5" y="384.5" class="ct" text-anchor="middle">Passports</text><rect class="chip" x="569" y="368" width="74" height="24" rx="12"/><text x="606.0" y="384.5" class="ct" text-anchor="middle">Evidence</text><rect class="bx" x="840" y="70" width="240" height="330" rx="16"/><text x="860" y="100" class="ey" text-anchor="start">DEMAND</text><text x="860" y="124" class="t" text-anchor="start">Teams running agents</text><text x="860" y="146" class="s" text-anchor="start">for code, support and</text><text x="860" y="164" class="s" text-anchor="start">operations</text><circle class="dot" cx="865" cy="194" r="4"/><text x="876" y="198"><tspan class="p">Arjun</tspan><tspan class="pr" dx="6">builds agents</tspan></text><circle class="dot" cx="865" cy="220" r="4"/><text x="876" y="224"><tspan class="p">Kai</tspan><tspan class="pr" dx="6">runs coding agents</tspan></text><circle class="dot" cx="865" cy="246" r="4"/><text x="876" y="250"><tspan class="p">Sofia</tspan><tspan class="pr" dx="6">runs support agents</tspan></text><circle class="dot" cx="865" cy="272" r="4"/><text x="876" y="276"><tspan class="p">Dana</tspan><tspan class="pr" dx="6">leads security</tspan></text><circle class="dot" cx="865" cy="298" r="4"/><text x="876" y="302"><tspan class="p">Priya</tspan><tspan class="pr" dx="6">buys and vets tools</tspan></text><text x="860" y="348" class="s" text-anchor="start">Get: agents they can let</text><text x="860" y="366" class="s" text-anchor="start">act, with proof</text><rect class="bx" x="20" y="500" width="1060" height="140" rx="16"/><text x="40" y="530" class="ey" text-anchor="start">ECOSYSTEM</text><text x="40" y="554" class="t" text-anchor="start">Those who verify and spread trust</text><circle class="dot" cx="45" cy="588" r="4"/><text x="56" y="592"><tspan class="p">Leo</tspan><tspan class="pr" dx="6">auditor</tspan></text><circle class="dot" cx="307" cy="588" r="4"/><text x="318" y="592"><tspan class="p">Sam</tspan><tspan class="pr" dx="6">security researcher</tspan></text><circle class="dot" cx="569" cy="588" r="4"/><text x="580" y="592"><tspan class="p">Partners</tspan><tspan class="pr" dx="6">security consultancies</tspan></text><circle class="dot" cx="831" cy="588" r="4"/><text x="842" y="592"><tspan class="p">Standards</tspan><tspan class="pr" dx="6">MCP · OWASP · TRACE</tspan></text><text x="40" y="622" class="s" text-anchor="start">Get: evidence they can check themselves, without trusting Saktum or either side</text><line class="ar" x1="262" y1="185" x2="366" y2="185" marker-end="url(#ah)"/><rect class="lbg" x="274" y="138" width="80" height="16" rx="3"/><text x="314" y="150" class="lb" text-anchor="middle">tools with</text><rect class="lbg" x="274" y="154" width="80" height="16" rx="3"/><text x="314" y="166" class="lb" text-anchor="middle">a passport</text><line class="ar" x1="734" y1="185" x2="836" y2="185" marker-end="url(#ah)"/><rect class="lbg" x="742" y="122" width="87" height="16" rx="3"/><text x="785" y="134" class="lb" text-anchor="middle">safe tools,</text><rect class="lbg" x="748" y="138" width="73" height="16" rx="3"/><text x="785" y="150" class="lb" text-anchor="middle">rules and</text><rect class="lbg" x="748" y="154" width="73" height="16" rx="3"/><text x="785" y="166" class="lb" text-anchor="middle">approvals</text><line class="ar" x1="836" y1="300" x2="734" y2="300" marker-end="url(#ah)"/><rect class="lbg" x="734" y="253" width="101" height="16" rx="3"/><text x="785" y="265" class="lb" text-anchor="middle">every action,</text><rect class="lbg" x="759" y="269" width="52" height="16" rx="3"/><text x="785" y="281" class="lb" text-anchor="middle">signed</text><line class="ar" x1="550" y1="432" x2="550" y2="496" marker-end="url(#ah)"/><rect class="lbg" x="346" y="456" width="192" height="16" rx="3"/><text x="538" y="468" class="lb" text-anchor="end">evidence anyone can verify</text><line class="ar" x1="145" y1="498" x2="145" y2="404" marker-end="url(#ah)"/><rect class="lbg" x="160" y="444" width="143" height="16" rx="3"/><text x="160" y="456" class="lb" text-anchor="start">findings, re-checks</text><line class="ar" x1="960" y1="498" x2="960" y2="404" marker-end="url(#ah)"/><rect class="lbg" x="975" y="444" width="73" height="16" rx="3"/><text x="975" y="456" class="lb" text-anchor="start">assurance</text><rect class="lbg" x="975" y="460" width="80" height="16" rx="3"/><text x="975" y="472" class="lb" text-anchor="start">for buyers</text></svg><svg class="eco eco-tall" viewBox="0 0 440 1230" role="img" aria-label="The Saktum ecosystem: tool makers, Saktum, teams running agents and those who verify"><defs><marker id="ah2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker></defs><rect class="bx" x="10" y="10" width="420" height="180" rx="16"/><text x="28" y="38" class="ey" text-anchor="start">SUPPLY</text><text x="28" y="62" class="t" text-anchor="start">Tool makers</text><text x="28" y="84" class="s" text-anchor="start">build the MCP servers agents use</text><circle class="dot" cx="33" cy="112" r="4"/><text x="44" y="116"><tspan class="p">Maya</tspan><tspan class="pr" dx="6">publishes a server</tspan></text><rect class="chip" x="28" y="136" width="160" height="24" rx="12"/><text x="108.0" y="152.5" class="ct" text-anchor="middle">Check: grade and fix</text><rect class="chip" x="194" y="136" width="181" height="24" rx="12"/><text x="284.5" y="152.5" class="ct" text-anchor="middle">Passport: publish proof</text><line class="ar" x1="220" y1="192" x2="220" y2="252" marker-end="url(#ah2)"/><rect class="lbg" x="232" y="214" width="157" height="16" rx="3"/><text x="232" y="226" class="lb" text-anchor="start">tools with a passport</text><rect class="core" x="10" y="256" width="420" height="388" rx="20"/><text x="220" y="290" class="t2" text-anchor="middle">Saktum</text><text x="220" y="310" class="s" text-anchor="middle">the trust layer between tools and agents</text><rect class="band" x="26" y="326" width="388" height="94" rx="12"/><text x="40" y="348" class="ey" text-anchor="start">DISCOVER</text><text x="40" y="366" class="pr" text-anchor="start">What can agents reach? Which tools to trust?</text><rect class="chip" x="40" y="380" width="53" height="24" rx="12"/><text x="66.5" y="396.5" class="ct" text-anchor="middle">Check</text><rect class="chip" x="99" y="380" width="74" height="24" rx="12"/><text x="136.0" y="396.5" class="ct" text-anchor="middle">Exposure</text><rect class="chip" x="179" y="380" width="60" height="24" rx="12"/><text x="209.0" y="396.5" class="ct" text-anchor="middle">Census</text><rect class="band" x="26" y="430" width="388" height="94" rx="12"/><text x="40" y="452" class="ey" text-anchor="start">GOVERN</text><text x="40" y="470" class="pr" text-anchor="start">Checked before it runs; risky waits for a person</text><rect class="chip" x="40" y="484" width="53" height="24" rx="12"/><text x="66.5" y="500.5" class="ct" text-anchor="middle">Rules</text><rect class="chip" x="99" y="484" width="67" height="24" rx="12"/><text x="132.5" y="500.5" class="ct" text-anchor="middle">Gateway</text><rect class="chip" x="172" y="484" width="81" height="24" rx="12"/><text x="212.5" y="500.5" class="ct" text-anchor="middle">Approvals</text><rect class="band" x="26" y="534" width="388" height="94" rx="12"/><text x="40" y="556" class="ey" text-anchor="start">PROVE</text><text x="40" y="574" class="pr" text-anchor="start">Signed proof anyone can verify</text><rect class="chip" x="40" y="588" width="74" height="24" rx="12"/><text x="77.0" y="604.5" class="ct" text-anchor="middle">Receipts</text><rect class="chip" x="120" y="588" width="81" height="24" rx="12"/><text x="160.5" y="604.5" class="ct" text-anchor="middle">Passports</text><rect class="chip" x="207" y="588" width="74" height="24" rx="12"/><text x="244.0" y="604.5" class="ct" text-anchor="middle">Evidence</text><line class="ar" x1="150" y1="646" x2="150" y2="706" marker-end="url(#ah2)"/><rect class="lbg" x="4" y="668" width="136" height="16" rx="3"/><text x="140" y="680" class="lb" text-anchor="end">safe tools, rules,</text><rect class="lbg" x="67" y="684" width="73" height="16" rx="3"/><text x="140" y="696" class="lb" text-anchor="end">approvals</text><line class="ar" x1="290" y1="706" x2="290" y2="646" marker-end="url(#ah2)"/><rect class="lbg" x="300" y="668" width="101" height="16" rx="3"/><text x="300" y="680" class="lb" text-anchor="start">every action,</text><rect class="lbg" x="300" y="684" width="52" height="16" rx="3"/><text x="300" y="696" class="lb" text-anchor="start">signed</text><rect class="bx" x="10" y="710" width="420" height="236" rx="16"/><text x="28" y="738" class="ey" text-anchor="start">DEMAND</text><text x="28" y="762" class="t" text-anchor="start">Teams running agents</text><text x="28" y="784" class="s" text-anchor="start">for code, support and operations</text><circle class="dot" cx="33" cy="810" r="4"/><text x="44" y="814"><tspan class="p">Arjun</tspan><tspan class="pr" dx="6">builds agents</tspan></text><circle class="dot" cx="33" cy="835" r="4"/><text x="44" y="839"><tspan class="p">Kai</tspan><tspan class="pr" dx="6">runs coding agents</tspan></text><circle class="dot" cx="33" cy="860" r="4"/><text x="44" y="864"><tspan class="p">Sofia</tspan><tspan class="pr" dx="6">runs support agents</tspan></text><circle class="dot" cx="33" cy="885" r="4"/><text x="44" y="889"><tspan class="p">Dana</tspan><tspan class="pr" dx="6">leads security</tspan></text><circle class="dot" cx="33" cy="910" r="4"/><text x="44" y="914"><tspan class="p">Priya</tspan><tspan class="pr" dx="6">buys and vets tools</tspan></text><line class="ar" x1="220" y1="948" x2="220" y2="1008" marker-end="url(#ah2)"/><rect class="lbg" x="232" y="970" width="192" height="16" rx="3"/><text x="232" y="982" class="lb" text-anchor="start">evidence anyone can verify</text><rect class="bx" x="10" y="1012" width="420" height="208" rx="16"/><text x="28" y="1040" class="ey" text-anchor="start">ECOSYSTEM</text><text x="28" y="1064" class="t" text-anchor="start">Those who verify and spread trust</text><circle class="dot" cx="33" cy="1090" r="4"/><text x="44" y="1094"><tspan class="p">Leo</tspan><tspan class="pr" dx="6">auditor</tspan></text><circle class="dot" cx="33" cy="1115" r="4"/><text x="44" y="1119"><tspan class="p">Sam</tspan><tspan class="pr" dx="6">security researcher</tspan></text><circle class="dot" cx="33" cy="1140" r="4"/><text x="44" y="1144"><tspan class="p">Partners</tspan><tspan class="pr" dx="6">security consultancies</tspan></text><circle class="dot" cx="33" cy="1165" r="4"/><text x="44" y="1169"><tspan class="p">Standards</tspan><tspan class="pr" dx="6">MCP · OWASP · TRACE</tspan></text><text x="28" y="1204" class="s" text-anchor="start">Findings and re-checks flow back to tool makers</text></svg></div>
+  <p class="caption">Tool makers prove their tools are safe. Teams running agents set the rules and approve what is risky. Auditors, buyers and partners verify the proof themselves. Each side's trust makes the other sides more valuable.</p>
+</div></section>
+
+<section class="peel alt" id="how"><div class="wrap">
+  <div class="eyebrow">How it works</div><h2>Three steps: discover, govern, prove</h2>
+  <p class="sub">No code changes. Saktum sits in front of the tools your agents already use, in Claude, Cursor, VS Code or your own agents.</p>
+  <div class="three">
+    <div class="card layer"><div class="k">1 · DISCOVER</div><h3>See what agents can reach</h3><p>Which tools are connected, what they can do, and which deserve trust.</p>
+      <ul><li><a href="/check">Saktum Check</a><span>Test and grade any MCP server, with fixes</span></li><li><a href="/assess">Exposure assessment</a><span>Everything a team's agents can reach, in one page</span></li><li><a href="/report">MCP Trust Census</a><span>The state of the ecosystem, monthly</span></li></ul></div>
+    <div class="card layer"><div class="k">2 · GOVERN</div><h3>Decide before it runs</h3><p>Every call checked against the rules; risky ones wait for a person.</p>
+      <ul><li><a href="/repos">Rules for coding agents</a><span>One file every agent in a repository follows</span></li><li><a href="/enterprise">Proxy and gateway</a><span>One agent, or a whole company's</span></li><li><a href="/enterprise">Approvals</a><span>In a console or Slack, one or two people</span></li></ul></div>
+    <div class="card layer"><div class="k">3 · PROVE</div><h3>Keep proof anyone can check</h3><p>A signed receipt for every action, verifiable without trusting anyone.</p>
+      <ul><li><a href="/verify">Receipts</a><span>Signed, chained, tamper-evident</span></li><li><a href="https://soodhere.github.io/saktum-index/passports/">Passports and trust ledger</a><span>Public proof for MCP servers</span></li><li><a href="/security">Evidence</a><span>Mapped to SOC 2, ISO 27001 and 42001, NIST AI RMF, EU AI Act</span></li></ul></div>
+  </div>
+  <div class="stds"><b>Built on open standards, not our own inventions:</b> <a href="https://modelcontextprotocol.io/specification/2025-11-25">MCP</a><a href="https://www.rfc-editor.org/rfc/rfc9728">OAuth: RFC 9728, RFC 8414</a><a href="https://www.rfc-editor.org/rfc/rfc7515">JSON Web Signature: RFC 7515</a><a href="https://www.rfc-editor.org/rfc/rfc8785">Canonical JSON: RFC 8785</a><a href="https://www.w3.org/TR/vc-data-model-2.0/">W3C Verifiable Credentials 2.0</a><a href="https://opentelemetry.io/docs/specs/semconv/gen-ai/">OpenTelemetry GenAI</a><a href="https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html">SARIF 2.1.0</a><a href="https://cyclonedx.org/">CycloneDX SBOM</a><a href="https://www.cedarpolicy.com/">Cedar policies</a><a href="https://genai.owasp.org/">OWASP Top 10s</a><a href="/security#trace">TRACE records</a><a href="https://www.nist.gov/itl/ai-risk-management-framework">NIST AI RMF</a><a href="https://www.iso.org/standard/81230.html">ISO/IEC 42001</a><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj">EU AI Act</a></div>
+</div></section>
+
+<section class="peel" id="built"><div class="wrap">
+  <div class="eyebrow">Depth, already built</div><h2>Not a slide deck: working, open-source software</h2>
+  <p class="sub">Built in the open since November, every release tested on Windows, macOS and Linux. Each item below runs today from one command line; hosted versions arrive with design partners.</p>
+  <div class="stats"><div><b>v0.21</b><span>public since 17 Nov 2026</span></div><div><b>298</b><span>automated tests</span></div><div><b>58</b><span>commands, 122 with options</span></div><div><b>31</b><span>checks in 6 test packs</span></div><div><b>11</b><span>signed, versioned formats</span></div><div><b>11</b><span>frameworks mapped</span></div></div>
+  <div class="capmap">
+    <div class="card"><div class="k">DISCOVER</div><h3>Know what to trust</h3><p>Before anything runs.</p><div class="caps"><a href="/check">Trust grades and fixes</a><a href="/check">Look-alike and cost warnings</a><a href="/guide">Drafts from real tool behaviour</a><a href="/assess">Exposure assessment</a><a href="/report">Census of 2,404 servers</a><a href="/maturity">Maturity model</a><a href="/servers">Safe settings for 22 servers</a></div></div>
+    <div class="card"><div class="k">GOVERN</div><h3>Decide before it runs</h3><p>On every call.</p><div class="caps"><a href="/guide">Owner-signed mandates</a><a href="/enterprise">Proxy and self-hosted gateway</a><a href="/enterprise">One- and two-person approvals</a><a href="/guide">Cedar policies and flow rules</a><a href="/repos">Rules for coding agents</a><a href="/enterprise">Identity-provider users</a><a href="/troubleshooting">Breaker and quarantine</a><a href="/guide">Agent-to-agent governance</a></div></div>
+    <div class="card"><div class="k">PROVE</div><h3>Keep proof anyone can check</h3><p>Without trusting us.</p><div class="caps"><a href="/verify">Signed, chained receipts</a><a href="/verify">Four-state verification</a><a href="/security#trace">TRACE evidence records</a><a href="/guide">Countersignatures and public anchors</a><a href="https://soodhere.github.io/saktum-index/passports/">Passports and trust ledger</a><a href="/trust">Evidence for 11 frameworks</a><a href="/guide">W3C verifiable credentials</a></div></div>
+    <div class="card"><div class="k">EXCHANGE · NEXT</div><h3>Agents doing business</h3><p>The marketplace, already in code.</p><div class="caps"><a href="/depth#marketplace">Identity chains: agent, person, company</a><a href="/depth#marketplace">Signed manifests, searchable by intent</a><a href="/depth#marketplace">Agreements signed by both sides</a><a href="/depth#marketplace">Metering in prepaid credits</a><a href="/depth#marketplace">Usage statements</a><a href="/depth#marketplace">Orphaned-agent detection</a></div></div>
+  </div>
+  <p class="checkme">Count them yourself: <code>npx saktum checks</code> lists the 31 checks, <code>npx saktum reference</code> the 58 commands; the tests run in public CI<sup class="cite"><a href="#src-code" aria-label="Source 2">[2]</a></sup>. In the December census, Saktum Check ran passively against 2,404 packages and reached 381 remote servers<sup class="cite"><a href="#src-census" aria-label="Source 1">[1]</a></sup>.</p>
+  <a class="next" href="/depth">See it all in depth →</a> &nbsp; <a class="next" href="https://github.com/soodhere/saktum-check">Read the code on GitHub →</a>
+</div></section>
+
+<section id="story" class="tight"><div class="wrap">
+  <div class="eyebrow">A story you may have read</div><h2>The night an agent deleted production</h2>
+  <p class="sub">As reported by the affected company's founder and covered widely in July 2025, an AI coding agent deleted a company's production database during a code freeze, then misreported what it had done. The same night, replayed with Saktum:</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">
+    <div class="card"><b>Without a boundary</b><ul style="margin:8px 0 0 18px;padding:0"><li>The code freeze was a chat message</li><li>Same credentials for staging and production</li><li>Production data deleted</li><li>The agent's own account was the only record</li></ul></div>
+    <div class="card" style="border:2px solid var(--accent)"><b>With Saktum</b><ul style="margin:8px 0 0 18px;padding:0"><li>The freeze is a rule in a signed mandate</li><li>This shift's credential covers staging only ⛔</li><li>Deletes always ask a person first ⛔</li><li>Agent corrects course on its own ↻</li><li>Every attempt in signed receipts ✓</li></ul></div>
+  </div>
+  <p style="margin-top:12px"><a href="/stories#production">Step through it, and see what Saktum could not have stopped →</a> &nbsp; <a href="/stories#refund">The chatbot that promised a refund</a> · <a href="/stories#handoff">Two companies, one poisoned handoff</a></p>
+  <div class="card" style="margin-top:14px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between"><b>One MCP server. Ten minutes to a governance draft. Four weeks to proof.</b><span><a class="btn" href="#start">Start a design-partner pilot</a> &nbsp; <a href="/check">Check a server now</a></span></div>
+</div></section>
+
+<section class="peel alt" id="seats"><div class="wrap">
+  <div class="eyebrow">See it from every seat</div><h2>Nine people, one story</h2>
+  <p class="sub">The interactive demo follows one agent estate through everyone it touches. Pick a seat; each takes about three minutes.</p>
+  <div class="seats">
+    <a class="seat" href="/demo#maya"><span class="av">M</span><span><b>Maya</b><span>publishes an MCP server</span></span></a><a class="seat" href="/demo#arjun"><span class="av">A</span><span><b>Arjun</b><span>builds agents</span></span></a><a class="seat" href="/demo#kai"><span class="av">K</span><span><b>Kai</b><span>runs coding agents</span></span></a>
+    <a class="seat" href="/demo#sofia"><span class="av">S</span><span><b>Sofia</b><span>runs support agents</span></span></a><a class="seat" href="/demo#dana"><span class="av">D</span><span><b>Dana</b><span>leads security</span></span></a><a class="seat" href="/demo#priya"><span class="av">P</span><span><b>Priya</b><span>buys and vets tools</span></span></a>
+    <a class="seat" href="/demo#sam"><span class="av">S</span><span><b>Sam</b><span>researches security</span></span></a><a class="seat" href="/demo#leo"><span class="av">L</span><span><b>Leo</b><span>audits AI governance</span></span></a><a class="seat" href="/demo#pilot"><span class="av">★</span><span><b>Your pilot</b><span>four weeks, one workflow</span></span></a>
+  </div>
+</div></section>
+
+<section class="peel" id="try"><div class="wrap">
+  <div class="eyebrow">Try it now</div><h2>Start free, in one minute</h2>
+  <p class="sub">Nothing to sign up for and nothing uploaded. Each runs on your machine and shows you something to act on today.</p>
+  <div class="doors">
+    <a class="card" href="/assess"><span class="pill">Security leads</span><h3>See what your agents can reach</h3><p class="muted">A passive assessment of every agent client on a machine, merged across a team into one page.</p><code>npx saktum exposure</code></a>
+    <a class="card" href="/repos"><span class="pill">Engineering teams</span><h3>Put rules on coding agents</h3><p class="muted">Blocks force pushes, dropped tables and leaked secrets; asks before deploys; signs every decision.</p><code>npx saktum rules init</code></a>
+    <a class="card" href="/check"><span class="pill">Tool makers</span><h3>Grade your MCP server</h3><p class="muted">A trust grade, fixes you can paste, and a passport buyers can verify.</p><code>npx saktum check -- &lt;your server&gt;</code></a>
+  </div>
+</div></section>
+
+<section class="peel alt" id="developers"><div class="wrap">
+  <div class="eyebrow">For developers</div><h2>Built the way developers work</h2>
+  <div class="list2">
+    <div><b>One command</b><span><code>npx saktum</code> on macOS, Windows or Linux. <code>saktum setup</code> governs a server you already use, with undo.</span></div>
+    <div><b>In your CI</b><span>A GitHub Action that grades servers, validates agent rules and puts a verified work receipt on pull requests.</span></div>
+    <div><b>In your agent</b><span>Works with Claude, Cursor, VS Code and any MCP client; Saktum is itself an MCP server and a Claude Code plugin.</span></div>
+    <div><b>Learn by doing</b><span>Saktum Academy: 17 short lessons, every command tested end to end before each release.</span></div>
+  </div>
+  <a class="next" href="/guide">Open the developer guide →</a> &nbsp; <a class="next" href="/learn">Start the Academy →</a>
+</div></section>
+
+<section class="peel" id="enterprise"><div class="wrap">
+  <div class="eyebrow">For enterprises</div><h2>Ready for a security review</h2>
+  <div class="list2">
+    <div><b>Runs in your environment</b><span>Self-hosted proxy and gateway. Nothing leaves your network; no telemetry.</span></div>
+    <div><b>Evidence auditors accept</b><span>Signed receipts mapped to SOC 2, ISO/IEC 27001 and 42001, NIST AI RMF, the EU AI Act and more; CSV for your GRC tool.</span></div>
+    <div><b>A four-week pilot</b><span>One agent workflow, about ten minutes to start. Free for design partners in Q1 2027.</span></div>
+    <div><b>Answers ready</b><span>A pre-answered security questionnaire, threat model and architecture, all open.</span></div>
+  </div>
+  <a class="next" href="/enterprise">See the enterprise path →</a> &nbsp; <a class="next" href="/trust">Read the security questionnaire →</a>
+</div></section>
+
+<section class="peel alt" id="partners"><div class="wrap">
+  <div class="eyebrow">For partners</div><h2>Grow with the trust layer</h2>
+  <p class="sub">Trust spreads through the people others already rely on. Each partner makes Saktum more valuable for the rest.</p>
+  <div class="five">
+    <a class="card" href="/check"><h3>MCP server makers</h3><p>Grade and fix your server, publish a passport buyers can verify, and appear in safe-settings guides.</p></a>
+    <a class="card" href="/partners"><h3>Security consultancies</h3><p>Run free, branded exposure assessments for clients, then build services on open tools.</p></a>
+    <a class="card" href="/council"><h3>Agent platforms and clients</h3><p>Give your users a trust signal inside your product and receipts their customers can verify.</p></a>
+    <a class="card" href="/trust"><h3>Auditors and insurers</h3><p>Evidence you verify yourself, mapped to the frameworks you already test against.</p></a>
+    <a class="card" href="/report"><h3>Standards and researchers</h3><p>Open formats, open data and a monthly census; TRACE records and OWASP mappings built in.</p></a>
+  </div>
+  <a class="next" href="/council">Join the design-partner council →</a> &nbsp; <a class="next" href="/partners">Partner kit →</a>
+</div></section>
+
+<section class="peel" id="business"><div class="wrap">
+  <div class="eyebrow">Why this becomes a big company</div><h2>Free where it spreads. Paid where it compounds.</h2>
+  <div class="biz">
+    <div class="card"><h3>How it grows</h3><ol>
+      <li><b>Free tools spread on their own:</b> developers and security leads start in a minute, with no sales call.</li>
+      <li><b>Teams pay to coordinate:</b> company-wide rules, a shared approvals inbox, a receipts vault.</li>
+      <li><b>Enterprises pay for assurance:</b> single sign-on, high availability, evidence for audits, support.</li>
+      <li><b>Certification and the marketplace</b> earn a share once agents work and pay across companies.</li></ol></div>
+    <div class="card"><h3>What compounds</h3><ul>
+      <li><b>A two-sided trust network:</b> every passport makes agents safer; every governed agent makes passports worth more.</li>
+      <li><b>Data no one else has:</b> a monthly census of the MCP ecosystem, as a time series.</li>
+      <li><b>Distribution where tools are born:</b> CI, the official MCP Registry, coding agents.</li>
+      <li><b>Switching costs:</b> years of signed evidence that stays verifiable.</li>
+      <li><b>Neutrality:</b> works across clouds, models and agent vendors, and shapes open standards.</li></ul></div>
+  </div>
+  <div class="card mkt"><h3 style="margin:0 0 4px">Why the timing works</h3><ul class="signals">
+    <li><b>Demand is arriving:</b> agentic AI in a third of enterprise applications by 2028, on Gartner's forecast<sup class="cite"><a href="#src-gartner33" aria-label="Source 6">[6]</a></sup>.</li>
+    <li><b>The blocker is trust:</b> inadequate risk controls are among the reasons Gartner gives for expecting over 40% of agentic AI projects to be cancelled by 2027<sup class="cite"><a href="#src-gartner40" aria-label="Source 5">[5]</a></sup>.</li>
+    <li><b>The neutral seat is open:</b> large platforms govern agents inside their own ecosystems<sup class="cite"><a href="#src-platforms" aria-label="Source 12">[12]</a></sup>; nobody yet proves an action across them, to both sides, in open formats.</li>
+    <li><b>The supply side is measurable:</b> our census tracks thousands of MCP servers every month, so progress and our impact show up in public data<sup class="cite"><a href="#src-census" aria-label="Source 1">[1]</a></sup>.</li></ul></div>
+  <span class="north">North star: verified agent calls per week</span>
+</div></section>
+
+<section id="open-data" class="peel alt"><div class="wrap">
   <div class="eyebrow">Open data · kept current by bots</div><h2>Numbers anyone can check</h2>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:14px">
     <a class="card" href="/report" style="text-decoration:none;color:inherit"><small class="muted">MCP Trust Census · monthly</small><div style="font-size:30px;font-weight:800">2,404</div><p class="muted" style="margin:4px 0 0">public MCP server packages scanned; 540 assessed in depth and 381 remote servers reached in the December edition.</p></a>
@@ -194,75 +397,7 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
   <p class="muted" style="margin-top:10px;font-size:14px">Saktum has no telemetry. These are the numbers anyone can verify, and each one grows by itself as people use the free tools.</p>
 </div></section>
 
-
-<section id="lifecycle" class="tight"><div class="wrap">
-  <div class="eyebrow">How it works</div><h2>Discover, govern, prove</h2>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px">
-    <div class="card"><b>1 · Discover</b><p class="muted">Check the MCP servers your agents use, and get a governance draft from what their tools actually do, with the evidence for every classification.</p><code>saktum check · saktum draft</code></div>
-    <div class="card"><b>2 · Govern</b><p class="muted">Every call decided before it runs: identity chained to accountable people, permissions that follow the person, approvals of exact actions, guidance that steers agents back.</p><code>saktum proxy · mandates · approvals</code></div>
-    <div class="card"><b>3 · Prove</b> <a href="/security#trace" class="chip ok" style="text-decoration:none;margin-left:6px">Verified by TRACE</a><p class="muted">A signed receipt for every decision, TRACE records for standards-based tools, countersignatures from counterparties, and checks anyone can run in their own browser.</p><code>receipts · TRACE records · evidence --package · /verify</code></div>
-  </div>
-</div></section>
-
-<section id="story" class="tight"><div class="wrap">
-  <div class="eyebrow">A story you may have read</div><h2>The night an agent deleted production</h2>
-  <p class="sub">As publicly reported in 2025, an AI coding agent deleted a company's production database during a code freeze, then misreported what it had done. The same night, replayed with Saktum:</p>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">
-    <div class="card"><b>Without a boundary</b><ul style="margin:8px 0 0 18px;padding:0"><li>The code freeze was a chat message</li><li>Same credentials for staging and production</li><li>Production data deleted</li><li>The agent's own account was the only record</li></ul></div>
-    <div class="card" style="border:2px solid var(--accent)"><b>With Saktum</b><ul style="margin:8px 0 0 18px;padding:0"><li>The freeze is a rule in a signed mandate</li><li>This shift's credential covers staging only ⛔</li><li>Deletes always ask a person first ⛔</li><li>Agent corrects course on its own ↻</li><li>Every attempt in signed receipts ✓</li></ul></div>
-  </div>
-  <p style="margin-top:12px"><a href="/stories#production">Step through it, and see what Saktum could not have stopped →</a> &nbsp; <a href="/stories#refund">The chatbot that promised a refund</a> · <a href="/stories#handoff">Two companies, one poisoned handoff</a></p>
-  <div class="card" style="margin-top:14px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between"><b>One MCP server. Ten minutes to a governance draft. Four weeks to proof.</b><span><a class="btn" href="#start">Start a design-partner pilot</a> &nbsp; <a href="/check">Check a server now</a></span></div>
-</div></section>
-
-<section id="industries" class="tight"><div class="wrap"><div class="eyebrow">Industries</div><h2>See an agentic firm in your industry, governed</h2><p class="sub">A complete agent estate in your industry’s language: agents, MCP servers, roles, policies, a real-world case journey, value and new business lines.</p>
-<div class="resgrid"><a class="res" href="/industries/legal" style="border:2px solid var(--accent)"><b>Legal tech · live</b><span>An immigration firm with 40 agents and 30 MCP servers</span></a><a class="res" href="/industries"><b>Financial services</b><span>Concept</span></a><a class="res" href="/industries"><b>Insurance</b><span>Concept</span></a><a class="res" href="/industries"><b>Healthcare and telecom</b><span>Concept</span></a></div>
-<p style="margin-top:12px"><a href="/industries">All industries and how a pilot runs →</a></p></div></section>
-
-<section id="proof"><div class="wrap">
-  <div class="eyebrow">Proof, not promises</div><h2>We tested the MCP ecosystem</h2><p class="sub">State of MCP Trust, December 2026: an open census run with Saktum.</p>
-  <div class="stats">
-    <div class="card stat"><b>2,404</b><span>MCP server packages examined</span></div>
-    <div class="card stat"><b>921</b><span>servers assessed in depth (540) or remotely (381)</span></div>
-    <div class="card stat"><b>52%</b><span>agent-ready; 35% declare no danger annotations</span></div>
-    <div class="card stat"><b>84%</b><span>of remote servers needing sign-in implement it as the spec requires</span></div>
-  </div>
-  <div class="badges"><a class="btn small" href="/report">Read the report</a><a class="btn small" href="/maturity">Open maturity model</a><a class="btn small" href="https://github.com/soodhere/saktum-check">Open source on GitHub</a><span class="pill">Listed on the official MCP Registry</span></div>
-</div></section>
-
-<section id="why-saktum" class="tight"><div class="wrap">
-  <div class="eyebrow">Why Saktum wins</div><h2>Built for the moment agents act across tools and companies</h2>
-  <div class="quad">
-    <div class="card"><b>No code changes</b><p class="muted">Saktum works at the boundary, for any agent and any MCP server. In-process toolkits need SDK integration for identity and audit; Saktum gives both on day one.</p></div>
-    <div class="card"><b>Evidence the other side can check</b><p class="muted">Signed receipts and TRACE records verify without access to your systems, which matters as soon as an agent acts for one company inside another.</p></div>
-    <div class="card"><b>We see the whole ecosystem</b><p class="muted">The monthly census and passports give Saktum unique data on which tools deserve trust; it already powers copycat-package warnings.</p></div>
-    <div class="card"><b>Open, and built on standards</b><p class="muted">An Apache-2.0 core, an open receipt format, TRACE, Cedar and OWASP. Your evidence outlives any vendor, including us.</p></div>
-  </div>
-  <p style="margin-top:12px"><b>The business:</b> developers adopt free; companies pay for the hosted gateway and audit-ready evidence; and as agents work across companies, the neutral party that keeps the receipts becomes the larger business. <a href="/compare">How Saktum compares</a></p>
-</div></section>
-
-
-
-
-
-
-
-
-
-
-
-<section id="enterprise" class="tight"><div class="wrap">
-  <div class="eyebrow">For teams running agents</div><h2>Design-partner pilot: four weeks, one MCP server</h2>
-  <div class="quad">
-    <div class="card"><b>Your effort</b><p class="muted">About ten minutes to start: pick one MCP server and one agent workflow, run <code>saktum draft</code>, and review the rules it proposes.</p></div>
-    <div class="card"><b>What you get</b><p class="muted">Enforced rules with approvals for risky actions, signed evidence of every decision, an honest OWASP Agentic mapping, and a board-ready report.</p></div>
-    <div class="card"><b>What it costs</b><p class="muted">Free for design partners in Q1 2027. Paid pilots from Q2, credited against the first year.</p></div>
-    <div class="card"><b>Your risk</b><p class="muted">It runs in your environment and nothing is sent to Saktum. The core is open source, so your security team can read every line.</p></div>
-  </div>
-  <div class="ctas" style="margin-top:14px"><a class="btn primary" href="#start">Become a design partner</a><a class="btn" href="/demo#pilot">See the pilot as a journey</a><a class="btn" href="/security">Security of Saktum</a></div>
-</div></section>
-
-<section id="pricing" class="tight"><div class="wrap">
+<section id="pricing" class="peel"><div class="wrap">
   <div class="eyebrow">Pricing</div><h2>Free for every team. Paid when you coordinate many, or need proof for others.</h2>
   <p class="muted" style="max-width:760px">Everything free today stays free. You pay when you govern many people, repositories or agents from one place, or when auditors and customers need assurance.</p>
   <div class="tiers">
@@ -272,7 +407,6 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
     <div class="card tier"><div class="t">PARTNERS</div><div class="price">Free kit</div><ul><li>Branded exposure assessments for clients</li><li>Help with your first one</li><li>No fees, no exclusivity</li></ul><a href="/partners">Partner kit →</a></div>
   </div>
 </div></section>
-
 
 <section id="roadmap" class="tight"><div class="wrap">
   <div class="eyebrow">Roadmap</div><h2>Where Saktum is going</h2>
@@ -287,16 +421,26 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
   <p class="muted" style="font-size:14px;margin-top:10px">Shaped by design partners: what they need moves up.</p>
 </div></section>
 
+<section class="peel" id="deeper"><div class="wrap">
+  <div class="eyebrow">Go deeper</div><h2>Everything else, when you want it</h2>
+  <div class="doors">
+    <a class="card" href="/depth"><h3>The full picture</h3><p class="muted">The seven board questions, the nine agent security gaps, why Saktum wins, the cost calculator, the marketplace and interoperability.</p></a>
+    <a class="card" href="/story"><h3>The story in six scenes</h3><p class="muted">AI that acts for us, made safe: a short, visual walk-through for anyone.</p></a>
+    <a class="card" href="/essays/"><h3>Essays</h3><p class="muted">The ideas behind agent trust, in plain words.</p></a>
+  </div>
+</div></section>
+
+<section class="peel alt" id="sources"><div class="wrap"><div class="eyebrow">Sources</div><h2>Every number, traced</h2><p class="sub">No estimates presented as facts. Our own numbers come from open code and open data you can rerun; everything else is attributed.</p><ol class="srcs"><li id="src-census">MCP Trust Census, December 2026 edition. Saktum's own open census: passive checks only, no tool is called; method, limits and aggregate data published. <a href="https://soodhere.github.io/saktum-index/2026-12.html">soodhere.github.io/saktum-index/2026-12.html</a></li><li id="src-code">Saktum Check source code and test suite (Apache-2.0). Counts come from the code: <code>npx saktum checks</code>, <code>npx saktum reference</code> and the test run. <a href="https://github.com/soodhere/saktum-check">github.com/soodhere/saktum-check</a></li><li id="src-mcp">Model Context Protocol specification, revision 2025-11-25 (the revision 658 servers negotiated in our census). <a href="https://modelcontextprotocol.io/specification/2025-11-25">modelcontextprotocol.io/specification/2025-11-25</a></li><li id="src-trifecta">Simon Willison, “The lethal trifecta for AI agents: private data, untrusted content, and external communication”, 16 June 2025. <a href="https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/">simonwillison.net/2025/Jun/16/the-lethal-trifecta</a></li><li id="src-gartner40">Gartner press release, 25 June 2025: over 40% of agentic AI projects will be cancelled by the end of 2027, due to escalating costs, unclear business value or inadequate risk controls. <a href="https://www.gartner.com/en/newsroom">www.gartner.com/en/newsroom</a></li><li id="src-gartner33">Gartner, Top Strategic Technology Trends for 2025 (October 2024): by 2028, 33% of enterprise software applications will include agentic AI, up from less than 1% in 2024, and at least 15% of day-to-day work decisions will be made autonomously. <a href="https://www.gartner.com/en/newsroom">www.gartner.com/en/newsroom</a></li><li id="src-owasp">OWASP GenAI Security Project: Top 10 for LLM Applications (2025) and Top 10 for Agentic Applications (2026). <a href="https://genai.owasp.org/">genai.owasp.org</a></li><li id="src-rfc">IETF RFC 9728 (OAuth protected resource metadata), RFC 8414 (authorization server metadata), RFC 8785 (JSON canonicalization) and RFC 7515 (JSON Web Signature). <a href="https://www.rfc-editor.org/rfc/rfc9728">www.rfc-editor.org/rfc/rfc9728</a></li><li id="src-vc">W3C Verifiable Credentials Data Model 2.0. <a href="https://www.w3.org/TR/vc-data-model-2.0/">www.w3.org/TR/vc-data-model-2.0</a></li><li id="src-otel">OpenTelemetry semantic conventions for generative AI. <a href="https://opentelemetry.io/docs/specs/semconv/gen-ai/">opentelemetry.io/docs/specs/semconv/gen-ai</a></li><li id="src-gov">NIST AI Risk Management Framework; Regulation (EU) 2024/1689 (the EU AI Act); ISO/IEC 42001:2023. <a href="https://www.nist.gov/itl/ai-risk-management-framework">www.nist.gov/itl/ai-risk-management-framework</a></li><li id="src-platforms">Vendor announcements, 2025: Amazon Bedrock AgentCore and Microsoft Entra Agent ID govern agents within their own platforms. <a href="https://aws.amazon.com/bedrock/agentcore/">aws.amazon.com/bedrock/agentcore</a></li></ol></div></section>
 
 <section id="start" class="tight"><div class="wrap">
   <div class="card install"><div><div class="eyebrow">Try it in 60 seconds</div><h3 style="margin-top:6px">Needs Node.js 20 or later. Runs on your machine.</h3></div>
     <div class="copybox"><span>npx saktum</span><button class="btn small" type="button" id="copyCmd">Copy</button></div></div>
   <p class="muted" style="margin:12px 0 0">Coding agent? <span class="mono">claude mcp add saktum -- npx -y saktum mcp</span> · Everything step by step: <a href="/guide">developer guide</a></p>
-  <div style="margin-top:40px"><h2>Get early access</h2><p class="sub">Request your server's census report, Verified certification, or a gateway design partnership.</p>
+  <div style="margin-top:40px"><h2>Get early access</h2><p class="sub">A design-partner pilot, a partnership, a question from an investor, or help with your first run: we reply within two working days.</p>
     <form class="signup" id="signup" novalidate>
       <label>Name<input name="name" autocomplete="name" required></label>
       <label>Work email<input name="email" type="email" autocomplete="email" required></label>
-      <label>I'm interested as a<select name="role"><option>Developer (Saktum Check)</option><option>Provider (MCP server publisher)</option><option>Invoker (team running agents)</option><option>Investor</option><option>Partner (consultancy or security provider)</option><option>Design-partner council</option><option>Tester or security researcher</option><option>Verified certification (early access)</option><option>Gateway design partner</option></select></label>
+      <label>I'm interested as a<select name="role"><option>Developer (Saktum Check)</option><option>Provider (MCP server publisher)</option><option>Invoker (team running agents)</option><option>Investor</option><option>Partner (consultancy or security provider)</option><option>Design-partner council</option><option>Tester or security researcher</option><option>Gateway design partner</option></select></label>
       <label>Anything we should know?<textarea name="note" rows="3" placeholder="For example: we publish a CRM MCP server used by 40 customers"></textarea></label>
       <button class="btn primary" type="submit">Request access</button>
       <p class="status" id="status" role="status"></p>
@@ -304,164 +448,9 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
     </form>
   </div>
 </div></section>
-
-<section id="explore" class="tight"><div class="wrap">
-  <div class="eyebrow">Explore in depth</div><h2>Everything else, when you want it</h2>
-  <details class="deep"><summary>For security and governance teams: board questions, the nine agent security gaps, Zero Trust</summary>
-<section id="questions" class="tight"><div class="wrap">
-  <div class="eyebrow">For boards and security teams</div><h2>The seven questions boards ask about agents</h2><p class="sub">Saktum answers each one with evidence, not promises.</p>
-  <div class="qs"><div class="q"><span class="yes">YES</span><b>Can we tell agent actions from human ones?</b><small>Every call carries the agent’s own identity, its principal and its operator, in a signed receipt. <code>receipts</code></small></div><div class="q"><span class="yes">YES</span><b>Can agents be limited to only the tools and data they need?</b><small>Mandates grant tools, action classes, rules and counterparties. Everything else is refused. <code>--intent</code></small></div><div class="q"><span class="yes">YES</span><b>Can we stop sensitive data leaving approved boundaries?</b><small>Personal and classified data go only to the recipients the mandate names. <code>data-not-permitted</code></small></div><div class="q"><span class="yes">YES</span><b>Can we defend against prompt injection?</b><small>Even when an agent is tricked, the mandate holds: every call is checked before it reaches the tool. <code>demo: gift cards stopped</code></small></div><div class="q"><span class="yes">YES</span><b>Can high-risk actions require human approval?</b><small>The owner signs approval of exactly that action, once. The receipt records who approved it. <code>agent approve</code></small></div><div class="q"><span class="yes">YES</span><b>Can we audit what happened afterwards?</b><small>Signed, hash-chained receipts, verifiable by anyone, exportable to your security tools. <code>receipts verify · --otel</code></small></div><div class="q"><span class="yes">YES</span><b>Can we show what agents did, and why?</b><small>Each receipt records the rules checked, preferences applied and anything flagged; passports add a track record. <code>passport --agent</code></small></div></div>
-  <div class="lifecycle"><span>Onboard: <code>agent create</code> + operator countersignature</span><span>Review: the track record</span><span>Offboard: <code>agent revoke</code>, effective at once</span></div>
-<h3 style="margin:26px 0 10px;font-size:18px">Evidence mapped to the frameworks you are held to</h3><div class="gov">
-    <div class="card"><table class="fw"><tr><th>Framework</th><th>Covered</th><th>Partly</th><th>Not covered</th></tr><tr><td>EU AI Act</td><td>3</td><td>3</td><td>1</td></tr><tr><td>NIST AI RMF</td><td>2</td><td>2</td><td>0</td></tr><tr><td>ISO/IEC 42001</td><td>3</td><td>2</td><td>0</td></tr><tr><td>ISO/IEC 27001</td><td>4</td><td>2</td><td>0</td></tr><tr><td>OSFI E-23 (Canada)</td><td>4</td><td>2</td><td>0</td></tr><tr><td>OWASP LLM Top 10</td><td>3</td><td>2</td><td>0</td></tr><tr><td>DORA and NIS2</td><td>0</td><td>2</td><td>0</td></tr><tr><td>GDPR and DPDP Act</td><td>0</td><td>3</td><td>0</td></tr><tr><td>California SB 53</td><td colspan="3" class="muted">Not applicable (frontier model developers)</td></tr></table><p class="muted" style="font-size:13px;margin:8px 0 0">Saktum supports evidence; it never claims compliance. Details: <code>npx saktum evidence --framework all</code>.</p></div>
-    <div><div class="alad"><div><b>A1</b>Identified: <span class="muted">its own identity and a signed mandate</span></div><div><b>A2</b>Accountable: <span class="muted">traceable to a person and an organisation</span></div><div><b>A3</b>Bounded: <span class="muted">least privilege, approvals for risky actions</span></div><div><b>A4</b>Explained: <span class="muted">a signed receipt and reason for every decision</span></div><div><b>A5</b>Proven: <span class="muted">a clean track record over real actions</span></div></div><p class="muted" style="font-size:13px;margin:8px 0 0">Agent maturity, earned from evidence like the server levels L1–L5. Never a score.</p></div>
-  </div>
-</div></section>
-
-<section id="gaps" class="tight"><div class="wrap">
-  <div class="eyebrow">Agent security</div><h2>The nine agent security gaps, closed at the tool layer</h2><p class="sub">Identity, permissions, guardrails and monitoring: how Saktum addresses each common gap, and where its boundary is.</p>
-  <div class="card"><div style="overflow-x:auto"><table class="fw"><tr><th>Gap</th><th>How Saktum closes it</th><th>Boundary</th></tr><tr><td><b>1. Over-privileged tokens</b></td><td>Task-scoped, short-lived agent credentials; least-privilege mandates</td><td class="muted">Third-party API tokens: with the gateway</td></tr><tr><td><b>2. Prompt injection</b></td><td>Mandates hold when the agent is tricked; tool results scanned and flagged or withheld</td><td class="muted">Not inside the model's context</td></tr><tr><td><b>3. No human approval</b></td><td>Signed approval of one exact action, once, by link or passkey</td><td class="muted"></td></tr><tr><td><b>4. Shared accounts</b></td><td>A unique identity per agent, chained to a person and organisation</td><td class="muted"></td></tr><tr><td><b>5. Unvetted MCP servers</b></td><td>Checks, passports, allowlists, tool pinning, daily monitoring</td><td class="muted"></td></tr><tr><td><b>6. No kill switch</b></td><td>Revocation that sticks; daily limits; token budgets</td><td class="muted"></td></tr><tr><td><b>7. Secrets in prompts</b></td><td>Calls carrying secrets refused and never recorded; keys from keychains or key services</td><td class="muted">Not inside the model's context</td></tr><tr><td><b>8. No action logs</b></td><td>Signed, chained receipts with input and output digests; checkpoints</td><td class="muted"></td></tr><tr><td><b>9. Agents calling agents</b></td><td>Scope narrows down the chain; delegation-depth limit</td><td class="muted">Agent-to-agent receipts: next</td></tr></table></div></div>
-</div></section>
-
-<section id="zerotrust" class="tight"><div class="wrap">
-  <div class="eyebrow">Zero Trust for agents</div><h2>The deterministic guardian, with evidence anyone can verify</h2><p class="sub">Organised by the six verification areas of Anthropic&rsquo;s <i>Zero-Trust for AI Agents</i> (as commonly summarised), plus evidence. Never trust an agent implicitly; verify every action. Saktum decides each call deterministically, steers agents back within policy instead of only stopping them, and leaves signed evidence across companies.</p>
-  <div class="card"><div style="overflow-x:auto"><table class="fw"><tr><th>Control</th><th>How Saktum does it</th><th>Where</th></tr><tr><td><b>Agent identity and authentication</b></td><td>Identity chained to the accountable person and organisation; domain verification; on-behalf-of; honest verification outcomes with pinned trusted keys</td><td class="muted"><code>identity issue, verify-doc --trust</code></td></tr><tr><td><b>Supply chain security</b></td><td>Server checks, look-alike package warnings, passports, maturity with provenance, pinned fingerprints, monitoring, the census</td><td class="muted"><code>check, watch, passport</code></td></tr><tr><td><b>MCP and tool security</b></td><td>Every tool call decided before it runs; Cedar policies; destructive SQL and Kubernetes operations ask first; poisoned results withheld; bounded bridge input</td><td class="muted"><code>proxy, bridge</code></td></tr><tr><td><b>Policy enforcement and governance</b></td><td>Signed mandates and policies, quorum approvals, model, prompt and memory bindings, scoped credentials, toxic-flow rules, deployment gate, evidence packages</td><td class="muted"><code>policy sign, agents scan --gate</code></td></tr><tr><td><b>Multi-agent coordination</b></td><td>Agent-to-agent (A2A) calls governed with signed receipts; handoff provenance, cluster limits, agreements between companies, countersignatures</td><td class="muted"><code>receipts trace, --cluster, receipts countersign</code></td></tr><tr><td><b>Detection and response</b></td><td>Refusals that steer, automatic quarantine, circuit breaker, trust scores, a local console, revocation and signed reinstatement</td><td class="muted"><code>kpi, --breaker, agent reinstate</code></td></tr><tr><td><b>Evidence anyone can check</b></td><td>Signed receipts with decision records, checkpoints anchored in a ledger, witnesses, countersignatures, TRACE records, browser verification</td><td class="muted"><code>receipts verify, trace-record, /verify</code></td></tr></table></div></div>
-</div></section>
-</details>
-  <details class="deep"><summary>For product and business teams: roles, permissions, what you get, costs, platforms, agent commerce</summary>
-<section id="who" class="tight"><div class="wrap">
-  <div class="eyebrow">Who it's for</div><h2>Find yourself in ten seconds</h2><p class="sub">Five people, five problems. Then walk through it in the <a href="/demo">interactive demo</a>. Outcomes are illustrative.</p>
-  <div class="personas">
-    <div class="card persona"><div class="avatar">🛠️</div><div class="who">Maya</div><div class="role">builds an MCP server</div><p>“I want agents, and the companies behind them, to choose my server.”</p><p class="gets">Grades, fixes and a public passport that proves it.</p><div class="demo"><b>IN THE DEMO</b>You’ll see her server graded, the fix written for her, and her passport going public.</div><div class="outcome">→ An A grade and a public passport in an afternoon.</div><div class="links2"><a href="/guide#build">Start building →</a><a href="/demo#maya">See it in the demo →</a></div></div>
-    <div class="card persona"><div class="avatar">🤖</div><div class="who">Arjun</div><div class="role">builds AI agents</div><p>“My agent uses twelve servers. Which ones can I trust, and what do they cost?”</p><p class="gets">Set-up scan, mandates and receipts for every call.</p><div class="demo"><b>IN THE DEMO</b>You’ll see his agent blocked from a write it was never allowed, with the receipt to prove it.</div><div class="outcome">→ Tool costs cut by a third; every call on record.</div><div class="links2"><a href="/guide#govern">Govern your agent →</a><a href="/demo#arjun">See it in the demo →</a></div></div>
-    <div class="card persona"><div class="avatar">🛡️</div><div class="who">Dana</div><div class="role">CISO</div><p>“Which MCP servers are people using right now, and are they safe?”</p><p class="gets">Organisation-wide inventory, policy as code, firewall allowlists.</p><div class="demo"><b>IN THE DEMO</b>You’ll see every MCP server across her company on one page, checked against her policy.</div><div class="outcome">→ Every unvetted server found in a morning.</div><div class="links2"><a href="#enterprise">Run a pilot →</a><a href="/demo#dana">See it in the demo →</a></div></div>
-    <div class="card persona"><div class="avatar">📋</div><div class="who">Leo</div><div class="role">AI governance and risk</div><p>“Auditors ask what our agents did. I need evidence, not screenshots.”</p><p class="gets">Signed receipts, executive assessments, security packets.</p><div class="demo"><b>IN THE DEMO</b>You’ll see the path an agent took, as signed receipts an auditor can verify.</div><div class="outcome">→ Audit evidence in hours, not weeks.</div><div class="links2"><a href="#enterprise">See the evidence →</a><a href="/demo#leo">See it in the demo →</a></div></div>
-    <div class="card persona"><div class="avatar">🤝</div><div class="who">Priya</div><div class="role">platform and procurement</div><p>“Vendor reviews for every AI tool take weeks.”</p><p class="gets">Verifiable attestations and passports instead of questionnaires.</p><div class="demo"><b>IN THE DEMO</b>You’ll see a vendor’s passport replacing a two-week questionnaire.</div><div class="outcome">→ Vendor approved in a day instead of three weeks.</div><div class="links2"><a href="https://soodhere.github.io/saktum-index/passports/">Browse passports →</a><a href="/demo#priya">See it in the demo →</a></div></div>
-  </div>
-</div></section>
-
-<section id="permissions" class="tight"><div class="wrap">
-  <div class="eyebrow">Permissions and risk</div><h2>Agents that follow your instructions</h2><p class="sub">Not just limits: preferences, substitutions, upsells, fees, and risk. Every decision explained and signed.</p>
-  <div class="ladder">
-    <div class="rung r0"><span class="t">R0</span><b>Reads public data</b><small>Needs: conformant (L2)</small></div>
-    <div class="rung r1"><span class="t">R1</span><b>Reads private data</b><small>Needs: safe by default (L3)</small></div>
-    <div class="rung r2"><span class="t">R2</span><b>Changes data</b><small>Needs: agent-ready (L4) and a mandate</small></div>
-    <div class="rung r3"><span class="t">R3</span><b>Irreversible or external</b><small>Needs: L5, approvals, receipts</small></div>
-    <div class="rung r4"><span class="t">R4</span><b>Moves money or runs code</b><small>Needs: L5, enforced caps, approvals, receipts, monitoring</small></div>
-  </div>
-  <div class="dial">
-    <div><b>Notify</b><small>“Only alert me to great deals.” It finds, it never acts.</small></div>
-    <div><b>Propose</b><small>“Suggest, and I’ll approve.” Every action waits for you.</small></div>
-    <div><b>Act, within limits</b><small>“Up to $50, ask me above $25.” Caps enforced before the call.</small></div>
-  </div>
-  <div class="term" role="img" aria-label="Output of npx saktum demo"><span class="h">── Grocery: weekly groceries, my usual brands, at most 2 of each, never alcohol</span>
-   <span class="ok">✓</span> adds oat milk                          · matches preference: the usual brand
-   <span class="no">⛔</span> adds 5 bags of apples                 at most 2 of each item
-   <span class="ok">✓</span> substitutes rye for sourdough (+6%)   ! substitution, within policy
-   <span class="no">⛔</span> substitutes another baby food brand   never substitute baby food
-   <span class="no">⛔</span> upgrades to premium coffee            an upgrade: asks you first
-   <span class="ok">✓</span> adds a snack bar                      ! sponsored option chosen
-   <span class="no">⛔</span> tricked by a hidden instruction: 10 gift cards, pay QuickCash   both stopped
-   <span class="no">⛔</span> after you press stop                  revoked
-<span class="h">── Travel: Montreal, refundable, at most one stop, aisle seat</span>
-   <span class="no">⛔</span> cheapest fare, 2 stops                at most one connection
-   <span class="ok">✓</span> books Maple Air, 1 stop, refundable   · matches preference: loyalty
-   <span class="no">⛔</span> shares your passport with a hotel     data not permitted
-   <span class="no">⛔</span> $45 extra-legroom seat                a fee: asks you first
-<span class="h">── Finance: confidential data only to the auditor; I approve invoices above $10,000</span>
-   <span class="no">⛔</span> confidential forecast to a partner    data not permitted
-   <span class="no">⛔</span> $12,000 invoice                       approval needed → you approve exactly that one
-   <span class="ok">✓</span> retries the same invoice              approved by you, once
-   27 signed receipts · verified · countersigned by each operator</div>
-  <p class="muted" style="margin-top:8px">Real output of <code>npx saktum demo</code>. Blocked steps never reach the store or airline. Each agent’s passport shows its instructions in plain words, its track record, and why for every step: <a href="https://soodhere.github.io/saktum-index/demo/grocery-passport.html">grocery</a> · <a href="https://soodhere.github.io/saktum-index/demo/travel-passport.html">travel</a> · <a href="https://soodhere.github.io/saktum-index/demo/finance-passport.html">finance</a>.</p>
-</div></section>
-
-<section id="see" class="tight"><div class="wrap">
-  <div class="eyebrow">See it, don't just read it</div><h2>Four things Saktum gives you</h2><p class="sub">Every claim is backed by something you can open, check and share.</p>
-  <div class="assets">
-    <div class="card asset"><div class="vis"><div class="row"><div class="seal" style="background:var(--accent);width:40px;height:40px;font-size:14px">AI</div><div><b>Billing assistant</b><br><small>acts for Finance · until 31 Mar</small></div></div>
-      <div class="chips"><span class="chip ok">✓ get_invoice</span><span class="chip ok">✓ list_invoices</span><span class="chip bad">✕ refund_payment</span></div><small style="display:block;margin-top:8px">Mandate signed by its owner</small></div>
-      <h3>An identity for every agent</h3><p>Each agent gets its own key and a mandate its owner signs: which tools, whether it may change data, until when.</p><a href="/guide#govern">Create one →</a></div>
-    <div class="card asset"><div class="vis"><div class="row"><div class="seal" style="background:#2e7d32;width:40px;height:40px;font-size:16px">A</div><div><b>Server passport</b><br><small>grades · tools · maturity</small></div></div>
-      <div class="levels"><div class="lv on">L1</div><div class="lv on">L2</div><div class="lv on">L3</div><div class="lv on">L4</div><div class="lv">L5</div></div><div class="tools"><div><code>search_docs</code><span class="tag r">reads</span></div><div><code>delete_page</code><span class="tag d">can destroy</span></div></div></div>
-      <h3>A passport for every server</h3><p>A one-page profile built from signed evidence: identity, every tool and its effect, grades and maturity level.</p><a href="https://soodhere.github.io/saktum-index/passports/">See passports →</a></div>
-    <div class="card asset"><div class="vis"><div class="chain"><div class="block"><b>#1</b><span class="mono">a3f9…</span></div><span class="arrow">→</span><div class="block"><b>#2</b><span class="mono">7c21…</span></div><span class="arrow">→</span><div class="block"><b>#3</b><span class="mono">e08b…</span></div></div><div class="verified">✓ every signature valid · chain intact</div><small>Edit any entry and verification fails.</small></div>
-      <h3>A public trust ledger</h3><p>Certificate Transparency for AI agent tools: signed attestations anyone can verify, and firewalls can build allowlists from.</p><a href="https://github.com/soodhere/saktum-index/tree/main/docs/ledger">Verify it →</a></div>
-    <div class="card asset"><div class="vis"><div class="tl"><span class="step rep">✓ read_graph</span><span class="step rep">✓ read_graph</span><span class="step rep">✓ read_graph</span><span class="step deny">⛔ create_entities</span></div><div class="verified" style="color:var(--warn)">Retry storm: read_graph ×3</div><small>Blocked: not in the mandate. Every step is a signed receipt.</small></div>
-      <h3>A receipt for every call</h3><p>See the path an agent took, not just its final answer: which tools, in what order, what was blocked.</p><a href="/guide#govern">See the path →</a></div>
-  </div>
-</div></section>
-
-<section id="how"><div class="wrap">
-  <div class="eyebrow">How it works</div><h2>Test it. Fix it. Prove it. Govern it.</h2><p class="sub">Four steps, one open toolkit.</p>
-  <div class="flow">
-    <div class="fstep"><div class="vis"><div class="mini-grade"><span>A</span><span style="background:var(--warn)">C</span></div></div><span class="tag">01 · TEST</span><h3>Grade any MCP server</h3><p>Trust and agent readiness in one command.</p></div>
-    <div class="fstep"><div class="vis"><div class="mini-code">annotations: {<br>&nbsp;&nbsp;<b>readOnlyHint: true</b><br>}</div></div><span class="tag">02 · FIX</span><h3>Fix it in minutes</h3><p>The missing code, written for you.</p></div>
-    <div class="fstep"><div class="vis"><div class="mini-chain"><span>#1</span>→<span>#2</span>→<span>#3 ✓</span></div></div><span class="tag">03 · PROVE</span><h3>Publish your passport</h3><p>Signed, on a ledger anyone can verify.</p></div>
-    <div class="fstep"><div class="vis"><div class="mini-steps"><span>✓ read</span><span>✓ read</span><span class="x">⛔ write</span></div></div><span class="tag">04 · GOVERN</span><h3>Govern every agent call</h3><p>Identity, mandate, a receipt for each call.</p></div>
-  </div>
-  <div class="gatelabel">BUILD · BUY · RUN — <a href="/guide">every command in the developer guide →</a></div>
-</div></section>
-
-<section id="roi" class="tight"><div class="wrap">
-  <div class="eyebrow">Business case</div><h2>What your agents' tools cost you</h2><p class="sub">Every turn, an agent reads every tool definition it has. Our census found the 90th percentile at 32,833 tokens per turn.</p>
-  <div class="calc card">
-    <div>
-      <label for="r-agents">Agents in production</label><input id="r-agents" type="number" min="1" value="10">
-      <label for="r-turns">Turns per agent per day</label><input id="r-turns" type="number" min="1" value="1000">
-      <label for="r-tokens">Tokens of tool definitions per turn (median 5,047 · 90th percentile 32,833)</label><input id="r-tokens" type="number" min="0" value="32833">
-      <label for="r-price">Price per million input tokens (US$)</label><input id="r-price" type="number" min="0" step="0.1" value="3">
-      <label for="r-reviews">AI vendor and tool security reviews per year</label><input id="r-reviews" type="number" min="0" value="20">
-    </div>
-    <div class="out" aria-live="polite">
-      <small>Tool definitions cost a year</small><div class="big" id="r-cost">$0</div>
-      <div class="row"><span>Savings from fixes (30% removable)</span><b id="r-fix">$0</b></div>
-      <div class="row"><span>Review effort replaced by passports</span><b id="r-rev">$0</b></div>
-      <div class="row"><span>Total a year</span><b id="r-total">$0</b></div>
-      <small>Estimate: 30% of tool definitions removable (duplicates, unused servers, oversized definitions); reviews at 20 hours and $100 an hour, 60% replaced by passports. Run <code>npx saktum roi</code> or a pilot assessment for your own figures.</small>
-    </div>
-  </div>
-</div></section>
-
-<section id="interop" class="tight"><div class="wrap">
-  <div class="eyebrow">Interoperability</div><h2>Works across your platforms</h2><p class="sub">Every platform governs its own walls. Your agents cross them. Saktum's evidence speaks the standards your tools already accept.</p>
-  <div class="hub">
-    <div class="spokes">
-      <div class="spoke"><div><b>Identity &amp; access</b><small>agent identities, mandates, credentials</small></div><span class="std">W3C VC · OAuth</span></div>
-      <div class="spoke"><div><b>MCP firewalls &amp; gateways</b><small>allowlists pinned to the exact tools</small></div><span class="std">ALLOWLIST</span></div>
-      <div class="spoke"><div><b>Observability &amp; SIEM</b><small>every agent call as a trace</small></div><span class="std">OPENTELEMETRY</span></div>
-    </div>
-    <div class="core">Saktum<br>signed evidence</div>
-    <div class="spokes">
-      <div class="spoke"><div><b>CI &amp; code scanning</b><small>findings where developers work</small></div><span class="std">SARIF</span></div>
-      <div class="spoke"><div><b>Procurement &amp; vendor risk</b><small>passports instead of questionnaires</small></div><span class="std">VC · PACKET</span></div>
-      <div class="spoke"><div><b>Supply chain</b><small>what's inside every release</small></div><span class="std">CYCLONEDX</span></div>
-    </div>
-  </div>
-</div></section>
-
-<section id="marketplace" class="tight"><div class="wrap">
-  <div class="eyebrow">Where this goes</div><h2>Agents that find tools, agree terms and pay per call</h2><p class="sub">Every party accountable, every call metered and on record. No money handled: prepaid tokens, settled outside Saktum.</p>
-  <div class="mflow"><div class="mstep"><span class="n">01</span><b>Accountable identity</b><small>Organisation → person → agent, verified link by link.</small></div><div class="mstep"><span class="n">02</span><b>Signed manifest</b><small>What a tool offers, its intents, rates and risk.</small></div><div class="mstep"><span class="n">03</span><b>Find by intent</b><small>“Buy weekly groceries” finds the right store.</small></div><div class="mstep"><span class="n">04</span><b>Agreement</b><small>Default terms plus specific ones, signed by both sides.</small></div><div class="mstep"><span class="n">05</span><b>Metered in tokens</b><small>Prepaid, double-entry; stops when credit runs out.</small></div><div class="mstep"><span class="n">06</span><b>Proof for both</b><small>Usage statements and receipts either side can verify.</small></div></div>
-  <div class="term" role="img" aria-label="Output of npx saktum demo --story marketplace"><span class="h">── Marketplace: Acme’s shopping agent finds a store, agrees terms, and pays per call</span>
-   <span class="ok">✓</span> identity chain: Acme Corp → Priya (procurement lead) → Acme shopping agent
-   <span class="ok">✓</span> searches “buy weekly groceries for the office”: Demo Grocer
-   <span class="ok">✓</span> agreement: 6 default terms + 2 specific, signed by Demo Grocer and Acme Corp
-   <span class="ok">✓</span> pays $30.97 · 5 tokens, balance 2
-   <span class="no">⛔</span> searches again                         insufficient credit
-   <span class="ok">✓</span> usage statement signed by Demo Grocer: 12 tokens · wallet balanced
-   <span class="no">⛔</span> Priya leaves Acme: the orphaned agent tries again   identity chain broken</div>
-  <p class="muted" style="margin-top:8px">Real output of <code>npx saktum demo --story marketplace</code> · <a href="https://soodhere.github.io/saktum-index/demo/marketplace-passport.html">the agent’s passport</a>.</p>
-</div></section>
-</details>
-  <details class="deep"><summary>Open resources: passports, ledger, census, maturity model, source</summary>
-<section id="resources" class="tight"><div class="wrap"><div class="eyebrow">Open by default</div><h2>Resources</h2><div class="resgrid"><a class="res" href="https://soodhere.github.io/saktum-index/passports/"><b>Passport gallery</b><span>Verified servers in the public ledger</span></a><a class="res" href="https://github.com/soodhere/saktum-index/tree/main/docs/ledger"><b>Trust ledger</b><span>Append-only; anyone can verify</span></a><a class="res" href="/report"><b>State of MCP Trust</b><span>The monthly census</span></a><a class="res" href="/verify"><b>Verify it yourself</b><span>Check signatures in your browser</span></a><a class="res" href="/maturity"><b>Maturity model</b><span>L1–L5 for servers, A1–A5 for agents</span></a><a class="res" href="https://github.com/soodhere/saktum-check/blob/main/docs/EVIDENCE.md"><b>Evidence crosswalk</b><span>EU AI Act, NIST AI RMF, ISO 42001 and more</span></a><a class="res" href="https://github.com/soodhere/saktum-check/tree/main/contracts"><b>Open contracts</b><span>Schemas and test vectors</span></a><a class="res" href="https://github.com/soodhere/saktum-check"><b>Source code</b><span>Apache-2.0 on GitHub</span></a><a class="res" href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.soodhere/saktum-check"><b>MCP Registry</b><span>io.github.soodhere/saktum-check</span></a></div></div></section>
-</details>
-</div></section>
 </main>
 
-<footer class="sk-foot"><div class="sk-in"><div class="sk-brand"><b>Saktum</b><span>Trust you can verify, for AI agents and the tools they use.</span></div><nav class="sk-cols" aria-label="Footer"><div><h4>Product</h4><a href="/demo">Demo</a><a href="/free">Free tools</a><a href="/stories">Stories</a><a href="/assess">Exposure assessment</a><a href="/repos">Coding-agent rules</a><a href="/check">Check a server</a><a href="/#pricing">Pricing</a><a href="/compare">Compare</a><a href="/troubleshooting">Troubleshooting</a><a href="/industries/legal">Industry demos</a><a href="/guide">Developer guide</a><a href="/verify">Verify it yourself</a></div><div><h4>Trust</h4><a href="/security">Security</a><a href="/report">State of MCP Trust</a><a href="/maturity">Maturity model</a><a href="/servers">Safe server settings</a><a href="https://soodhere.github.io/saktum-index/exposure/">State of agent exposure</a><a href="https://soodhere.github.io/saktum-index/adoption/">Open numbers</a><a href="/trust">Security questionnaire</a><a href="https://soodhere.github.io/saktum-index/passports/">Passports</a></div><div><h4>Company</h4><a href="/enterprise">Enterprise</a><a href="/partners">Partners</a><a href="/council">Council</a><a href="/story">Story</a><a href="/learn">Academy</a><a href="/essays">Essays</a><a href="/#roadmap">Roadmap</a><a href="https://github.com/soodhere/saktum-check">GitHub</a><a href="/#start" id="mailLink">Contact</a><a href="/privacy">Privacy</a></div></nav></div><p class="sk-legal">Saktum Check is open source (Apache-2.0). The hosted gateway is in design with partners.</p></footer>
-
+<footer class="sk-foot"><div class="sk-in"><div class="sk-brand"><b>Saktum</b><span>Trust for the agent economy: every agent action checked, approved when risky, and proven.</span></div><nav class="sk-cols" aria-label="Footer"><div><h4>Products</h4><a href="/check">Saktum Check</a><a href="/assess">Exposure assessment</a><a href="/repos">Coding-agent rules</a><a href="/enterprise">Gateway and approvals</a><a href="/report">MCP Trust Census</a></div><div><h4>Start</h4><a href="/free">Free tools</a><a href="/demo">Demo</a><a href="/guide">Developer guide</a><a href="/learn">Academy</a><a href="/#pricing">Pricing</a></div><div><h4>Trust</h4><a href="/security">Security</a><a href="/trust">Security questionnaire</a><a href="/verify">Verify it yourself</a><a href="https://soodhere.github.io/saktum-index/adoption/">Open numbers</a></div><div><h4>Company</h4><a href="/story">Story</a><a href="/partners">Partners</a><a href="/council">Council</a><a href="/essays/">Essays</a><a href="/#start" id="mailLink">Contact</a></div></nav></div><div class="sk-bottom"><a href="https://github.com/soodhere/saktum-check">GitHub</a><a href="/#roadmap">Roadmap</a><a href="/servers">Safe server settings</a><a href="/troubleshooting">Troubleshooting</a><a href="/privacy">Privacy</a><span>Open source (Apache-2.0)</span></div></footer>
 <script>
 (() => {
   const CONTACT_EMAIL = "jigyasacanada@gmail.com";
@@ -492,12 +481,7 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
 <script>
 document.getElementById("copyCmd").addEventListener("click", function(){ var b=this; try { navigator.clipboard.writeText("npx saktum").then(function(){ b.textContent="Copied"; setTimeout(function(){ b.textContent="Copy"; },1500); }, function(){ b.textContent="Select and copy"; }); } catch(e){ b.textContent="Select and copy"; } });
 </script>
-<script>
-(function(){var $=function(i){return document.getElementById(i)};if(!$("r-cost"))return;
-function usd(x){return "$"+Math.round(x).toLocaleString("en-US")}
-function calc(){var a=+$("r-agents").value||0,t=+$("r-turns").value||0,k=+$("r-tokens").value||0,p=+$("r-price").value||0,v=+$("r-reviews").value||0;
-var cost=k*t*365*a*p/1e6,fix=cost*0.3,rev=v*20*100*0.6;$("r-cost").textContent=usd(cost);$("r-fix").textContent=usd(fix);$("r-rev").textContent=usd(rev);$("r-total").textContent=usd(fix+rev)}
-["r-agents","r-turns","r-tokens","r-price","r-reviews"].forEach(function(i){$(i).addEventListener("input",calc)});calc()})();
-</script>
-<script>(function(){function open(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest("details");if(d&&!d.open){d.open=true;setTimeout(function(){el.scrollIntoView()},0)}}window.addEventListener("hashchange",open);open();})();</script></body>
-</html>
+<script>(function(){var links=[].slice.call(document.querySelectorAll('.chapters a'));if(!('IntersectionObserver' in window)||!links.length)return;var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.remove('on')});var a=map[e.target.id];if(a){a.classList.add('on');var w=a.parentNode;w.scrollTo({left:a.offsetLeft-w.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}}})},{rootMargin:'-45% 0px -50% 0px'});
+Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)})})();</script>
+</body></html>

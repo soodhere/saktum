@@ -26,3 +26,6 @@
 - [Rules for coding agents](/repos): `npx saktum rules init` adds .saktum/agents.yml and a Claude Code PreToolUse hook; blocks force pushes, data deletion and secret leaks; asks before pushes and deploys; signed receipts, one file per agent session in .saktum/receipts/; `saktum rules status` proves the hook blocks; `saktum receipts pr-summary .saktum/receipts` for pull requests.
 - [Safe settings for popular MCP servers](/servers): which tools to allow and which should ask first.
 - [Security questionnaire](/trust), [Partners](/partners), [Design-partner council](/council).
+
+## Vision
+Saktum (Sanskrit sakshi, witness + Latin factum, deed: a witnessed deed) is the trust layer for the agent economy. It works at the three gates where trust is decided: build (test and grade tools in CI), buy (passports, a public trust ledger, evidence for procurement) and run (identity, rules, approvals and a signed receipt on every call). Long form: /depth.
