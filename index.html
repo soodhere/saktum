@@ -175,6 +175,16 @@ main section[id],main div[id]{scroll-margin-top:112px}
 .srcs{margin:16px 0 0;padding-left:22px;color:var(--ink-2);font-size:14.5px}.srcs li{margin:8px 0;scroll-margin-top:120px}.srcs li:target{background:var(--accent-2);border-radius:6px}.srcs a{color:var(--accent);word-break:break-word}
 .checkme{margin-top:12px;font-size:14px;color:var(--ink-2)}
 .mkt{margin-top:16px}
+.stages{margin-top:22px}.stages h3{margin:0 0 10px}.stg-wrap{overflow-x:auto}
+.stg{width:100%;border-collapse:collapse;font-size:15px}.stg th{text-align:left;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);padding:8px 10px;border-bottom:1px solid var(--line)}
+.stg td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink-2)}.stg td b{color:var(--ink)}.stg td.w{white-space:nowrap;color:var(--ink)}
+@media (max-width:700px){.stg thead{display:none}.stg tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.stg td{display:block;border:0;padding:2px 0}.stg td.w{color:var(--accent);font-weight:600}}
+.dp{margin:12px 0 0;font-size:15px}.dp a{color:var(--accent);font-weight:600;text-decoration:none}.dp a:hover{text-decoration:underline}
+.beach{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}.beach h3{margin:10px 0 12px}
+.beach dl{margin:0}.beach dt{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-top:12px}.beach dd{margin:4px 0 0;color:var(--ink-2)}
+.beach code{display:inline-block;margin-top:6px}
+.then{margin-top:18px;color:var(--ink-2);max-width:900px}.then b{color:var(--ink)}
+@media (max-width:900px){.beach{grid-template-columns:1fr}}
 .fit{margin-top:22px;padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
 .fit-h h3{margin:6px 0 14px;font-size:21px}
 .fit-g{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
@@ -194,11 +204,12 @@ main section[id],main div[id]{scroll-margin-top:112px}
 <main id="top">
 <div class="wrap hero">
   <div>
-    <div class="eyebrow">The proof layer for AI agents</div>
+    <div class="eyebrow">Control and proof for AI agents</div>
     <h1>Every agent action checked, approved when risky, and proven.</h1>
-    <p class="lede">AI agents now call tools, change data and spend money for people and companies. Saktum sits between the agents and their tools: it checks each action against the rules, asks a person when something is risky, and keeps proof anyone can verify.</p>
+    <p class="lede">AI agents now call tools, change data and spend money for people and companies. Saktum sits between the agents and their tools: it checks each action against the rules, asks a person when something is risky, and keeps proof anyone can verify. That is what lets agents move from pilots into production.</p>
     <div class="ctas"><a class="btn primary" href="/demo">See it in 3 minutes</a><a class="btn" href="/free">Try it free</a></div>
-    <div class="jump"><span>Jump to what you care about:</span><a href="#vision">Investor</a><a href="#partners">Partner</a><a href="#how">Running agents</a><a href="#try">Tool maker</a><a href="#developers">Developer</a></div>
+    <p class="dp"><a href="#start">Design partners: one agent workflow, four weeks, free in Q1 2027 →</a></p>
+    <div class="jump"><span>Jump to what you care about:</span><a href="#vision">Investor</a><a href="#beachhead">Security team</a><a href="#beachhead">Engineering team</a><a href="#try">Tool maker</a><a href="#partners">Partner</a></div>
     <p class="trustline">Open source (Apache-2.0) · v0.21 on npm and the official MCP Registry · 298 automated tests · no telemetry · <a href="#sources">every number sourced</a></p>
   </div>
   <div class="card" aria-label="Saktum console preview" style="padding:0;overflow:hidden">
@@ -216,7 +227,7 @@ main section[id],main div[id]{scroll-margin-top:112px}
   </div>
 </div>
 
-<nav class="chapters" aria-label="On this page"><div class="wrap"><a href="#vision">Vision</a><a href="#why">Why now</a><a href="#picture">Ecosystem</a><a href="#how">How it works</a><a href="#built">What's built</a><a href="#seats">See it</a><a href="#try">Try it</a><a href="#partners">Partners</a><a href="#business">Business</a><a href="#roadmap">Roadmap</a><a href="#sources">Sources</a><a href="#start">Contact</a></div></nav>
+<nav class="chapters" aria-label="On this page"><div class="wrap"><a href="#vision">Vision</a><a href="#why">Why now</a><a href="#picture">Ecosystem</a><a href="#how">How it works</a><a href="#beachhead">Where we start</a><a href="#built">What's built</a><a href="#seats">See it</a><a href="#try">Try it</a><a href="#partners">Partners</a><a href="#business">Business</a><a href="#roadmap">Roadmap</a><a href="#sources">Sources</a><a href="#start">Contact</a></div></nav>
 
 <section class="peel" id="vision"><div class="wrap">
   <div class="eyebrow">The vision</div><h2>The witness for every agent action</h2>
@@ -250,7 +261,7 @@ main section[id],main div[id]{scroll-margin-top:112px}
         <li><b>The platforms agree it matters,</b> and each governs agents inside its own walls: Amazon Bedrock AgentCore, Microsoft Entra Agent ID<sup class="cite"><a href="#src-platforms" aria-label="Source 12">[12]</a></sup>. Agents cross those walls; trust has to as well.</li>
       </ul></div>
   </div>
-  <div class="fit" id="fit"><div class="fit-h"><span class="eyebrow" style="margin:0">Where Saktum fits</span><h3>A crowded market, with one seat empty</h3></div><div class="fit-g"><div class="fit-c"><b>Gateways</b><span>route agent calls and manage access</span></div><div class="fit-c"><b>Agent ops</b><span>run and tune agents, show what they did and cut what they cost</span></div><div class="fit-c"><b>Cloud platforms</b><span>govern agents inside their own walls</span></div><div class="fit-c"><b>Prompt security</b><span>screen what goes into and out of models</span></div><div class="fit-c fit-s"><b>Saktum</b><span>proves what each agent was allowed to do, who approved it and what it did, in records anyone can check</span></div></div><p class="fit-p">None of the others leaves proof a third party can verify without trusting the vendor. Saktum is that proof layer, and it works with all of them: next to your gateway, feeding your dashboards (receipts export to OpenTelemetry), across clouds and clients. <a href="/compare">Compare in detail →</a></p></div>
+  <div class="fit" id="fit"><div class="fit-h"><span class="eyebrow" style="margin:0">Where Saktum fits</span><h3>A crowded market, with one seat empty</h3></div><div class="fit-g"><div class="fit-c"><b>Gateways</b><span>route agent calls and manage access</span></div><div class="fit-c"><b>Agent ops</b><span>run and tune agents, show what they did and cut what they cost</span></div><div class="fit-c"><b>Cloud platforms</b><span>govern agents inside their own walls</span></div><div class="fit-c"><b>Prompt security</b><span>screen what goes into and out of models</span></div><div class="fit-c fit-s"><b>Saktum</b><span>stops risky actions before they run, and proves what was allowed, who approved it and what happened, in records anyone can check</span></div></div><p class="fit-p">None of the others leaves proof a third party can verify without trusting the vendor. Saktum is that proof layer, and it works with all of them: next to your gateway, feeding your dashboards (receipts export to OpenTelemetry), across clouds and clients. <a href="/compare">Compare in detail →</a></p></div>
 </div></section>
 
 <section class="peel" id="picture"><div class="wrap">
@@ -293,7 +304,26 @@ main section[id],main div[id]{scroll-margin-top:112px}
   <div class="stds"><b>Built on open standards, not our own inventions:</b> <a href="https://modelcontextprotocol.io/specification/2025-11-25">MCP</a><a href="https://www.rfc-editor.org/rfc/rfc9728">OAuth: RFC 9728, RFC 8414</a><a href="https://www.rfc-editor.org/rfc/rfc7515">JSON Web Signature: RFC 7515</a><a href="https://www.rfc-editor.org/rfc/rfc8785">Canonical JSON: RFC 8785</a><a href="https://www.w3.org/TR/vc-data-model-2.0/">W3C Verifiable Credentials 2.0</a><a href="https://opentelemetry.io/docs/specs/semconv/gen-ai/">OpenTelemetry GenAI</a><a href="https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html">SARIF 2.1.0</a><a href="https://cyclonedx.org/">CycloneDX SBOM</a><a href="https://www.cedarpolicy.com/">Cedar policies</a><a href="https://genai.owasp.org/">OWASP Top 10s</a><a href="/security#trace">TRACE records</a><a href="https://www.nist.gov/itl/ai-risk-management-framework">NIST AI RMF</a><a href="https://www.iso.org/standard/81230.html">ISO/IEC 42001</a><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj">EU AI Act</a></div>
 </div></section>
 
-<section class="peel" id="built"><div class="wrap">
+<section class="peel" id="beachhead"><div class="wrap">
+  <div class="eyebrow">Where we start</div><h2>Two teams have this problem today</h2>
+  <p class="sub">The vision is the whole agent economy. The start is narrow: the people already letting agents touch real systems, who need a safe way to say yes.</p>
+  <div class="beach">
+    <div class="card"><span class="pill">Engineering teams</span><h3>Coding agents with access to real repositories</h3>
+      <dl><dt>The pain</dt><dd>Agents can force-push, read secrets, drop tables and deploy. Today the only safeguard is a person watching.</dd>
+      <dt>First value, free</dt><dd>One rules file every agent in the repository follows, a test that proves it blocks, and a signed work receipt on each pull request. <code>npx saktum rules init</code></dd>
+      <dt>What they pay for</dt><dd>The same rules across every repository and developer, a shared approvals inbox and a receipts vault for audits.</dd></dl>
+      <a class="next" href="/repos">Rules for coding agents →</a></div>
+    <div class="card"><span class="pill">Security teams</span><h3>Asked to approve MCP servers and agents</h3>
+      <dl><dt>The pain</dt><dd>No inventory of what agents can reach, no way to approve a tool with conditions, and no record that holds up in an audit.</dd>
+      <dt>First value, free</dt><dd>A passive exposure assessment across a team's machines, safe settings for popular servers, and grades for any server. <code>npx saktum exposure</code></dd>
+      <dt>What they pay for</dt><dd>A self-hosted gateway with approvals, identity-provider users, evidence mapped to their frameworks, and support.</dd></dl>
+      <a class="next" href="/assess">Exposure assessment →</a></div>
+  </div>
+  <p class="then"><b>Also early: AI vendors selling to enterprises.</b> A company shipping an agent or MCP server to enterprise customers can hand their security review a passport, a security packet and signed evidence, instead of starting every questionnaire from zero.</p>
+  <p class="then"><b>Then the network:</b> when buyers ask for proof, tool makers publish passports; every governed agent makes those passports worth more, and agents trading across companies need exactly this record. That is the path from a free tool to the trust layer.</p>
+</div></section>
+
+<section class="peel alt" id="built"><div class="wrap">
   <div class="eyebrow">Depth, already built</div><h2>Not a slide deck: working, open-source software</h2>
   <p class="sub">Built in the open since November, every release tested on Windows, macOS and Linux. Each item below runs today from one command line; hosted versions arrive with design partners.</p>
   <div class="stats"><div><b>v0.21</b><span>public since 17 Nov 2026</span></div><div><b>298</b><span>automated tests</span></div><div><b>58</b><span>commands, 122 with options</span></div><div><b>31</b><span>checks in 6 test packs</span></div><div><b>11</b><span>signed, versioned formats</span></div><div><b>11</b><span>frameworks mapped</span></div></div>
@@ -334,7 +364,7 @@ main section[id],main div[id]{scroll-margin-top:112px}
   <div class="doors">
     <a class="card" href="/assess"><span class="pill">Security leads</span><h3>See what your agents can reach</h3><p class="muted">A passive assessment of every agent client on a machine, merged across a team into one page.</p><code>npx saktum exposure</code></a>
     <a class="card" href="/repos"><span class="pill">Engineering teams</span><h3>Put rules on coding agents</h3><p class="muted">Blocks force pushes, dropped tables and leaked secrets; asks before deploys; signs every decision.</p><code>npx saktum rules init</code></a>
-    <a class="card" href="/check"><span class="pill">Tool makers</span><h3>Grade your MCP server</h3><p class="muted">A trust grade, fixes you can paste, and a passport buyers can verify.</p><code>npx saktum check -- &lt;your server&gt;</code></a>
+    <a class="card" href="/check"><span class="pill">Tool makers</span><h3>Grade your MCP server</h3><p class="muted">A trust grade, fixes you can paste, and a passport and security packet your enterprise buyers can verify.</p><code>npx saktum check -- &lt;your server&gt;</code></a>
   </div>
 </div></section>
 
@@ -375,12 +405,13 @@ main section[id],main div[id]{scroll-margin-top:112px}
 
 <section class="peel" id="business"><div class="wrap">
   <div class="eyebrow">Why this becomes a big company</div><h2>Free where it spreads. Paid where it compounds.</h2>
+<div class="card stages"><h3>Who pays, and when</h3><div class="stg-wrap"><table class="stg"><thead><tr><th>Stage</th><th>Who</th><th>Pays for</th><th>When</th></tr></thead><tbody><tr><td><b>Free, forever</b></td><td>Developers and single teams</td><td>Nothing: every tool that runs on your own machines</td><td class="w">Today</td></tr><tr><td><b>Design partners</b></td><td>Engineering and security teams moving agents into production</td><td>Free four-week pilots that shape Team and Enterprise</td><td class="w">Q1 2027</td></tr><tr><td><b>Paid pilots</b></td><td>Security and platform leads</td><td>A 90-day pilot on their own workflow, credited to the first year</td><td class="w">From Q2 2027</td></tr><tr><td><b>Team</b></td><td>Engineering organisations</td><td>Organisation-wide rules, a receipts vault and shared approvals, hosted; priced per developer</td><td class="w">Late 2027</td></tr><tr><td><b>Enterprise</b></td><td>CISO, platform and GRC teams</td><td>An annual self-hosted licence: single sign-on, high availability, connectors, support</td><td class="w">After paid pilots</td></tr><tr><td><b>Network</b></td><td>Tool makers, partners, companies whose agents trade</td><td>Certification, partner resale and verification between companies</td><td class="w">2028</td></tr></tbody></table></div><p class="muted" style="margin:10px 0 0;font-size:14px">A free feature never moves behind a paywall. People pay when they coordinate many people, repositories or agents, or when an auditor or customer needs assurance. Prices are set with design partners.</p></div>
   <div class="biz">
-    <div class="card"><h3>How it grows</h3><ol>
-      <li><b>Free tools spread on their own:</b> developers and security leads start in a minute, with no sales call.</li>
-      <li><b>Teams pay to coordinate:</b> company-wide rules, a shared approvals inbox, a receipts vault.</li>
-      <li><b>Enterprises pay for assurance:</b> single sign-on, high availability, evidence for audits, support.</li>
-      <li><b>Certification and the marketplace</b> earn a share once agents work and pay across companies.</li></ol></div>
+    <div class="card"><h3>How we reach them</h3><ul>
+      <li><b>Developers find us where they work:</b> npm, the official MCP Registry, a Claude Code plugin and a GitHub Action. Every rules badge and pull-request receipt shows the next team.</li>
+      <li><b>Security teams start from evidence:</b> the monthly census and a free exposure assessment, run by them or by a partner consultancy.</li>
+      <li><b>Compliance pulls:</b> when auditors and customers ask for records under the EU AI Act, ISO/IEC 42001 or SOC 2, receipts become a requirement, not a nice-to-have.</li>
+      <li><b>Founder-led first,</b> for the design partners and paid pilots; partners and self-serve carry the rest.</li></ul></div>
     <div class="card"><h3>What compounds</h3><ul>
       <li><b>A two-sided trust network:</b> every passport makes agents safer; every governed agent makes passports worth more.</li>
       <li><b>Data no one else has:</b> a monthly census of the MCP ecosystem, as a time series.</li>
@@ -411,8 +442,8 @@ main section[id],main div[id]{scroll-margin-top:112px}
   <p class="muted" style="max-width:760px">Everything free today stays free. You pay when you govern many people, repositories or agents from one place, or when auditors and customers need assurance.</p>
   <div class="tiers">
     <div class="card tier"><div class="t">FREE</div><div class="price">Open source, forever</div><ul><li>Exposure assessment and coding-agent rules</li><li>Checks, drafts, the proxy and a self-hosted gateway</li><li>Approvals, signed receipts and evidence</li></ul><a href="/free">Start in one minute →</a></div>
-    <div class="card tier"><div class="t">TEAM</div><div class="price">Hosted · in design with partners</div><ul><li>Organisation-wide rules for every repository</li><li>Receipt checks on private pull requests</li><li>Shared approvals inbox and exposure dashboard</li></ul><a href="#start" data-interest="Developer (Saktum Check)">Shape it with us →</a></div>
-    <div class="card tier hl"><div class="t">ENTERPRISE</div><div class="price">Self-hosted licence · design partners now</div><ul><li>Single sign-on, roles, high-availability gateway</li><li>Connectors to your GRC and SIEM tools</li><li>Support, long-term signed builds, security-review help</li><li>First pilots free; paid pilots from Q2 2027</li></ul><a href="/enterprise">Become a design partner →</a></div>
+    <div class="card tier"><div class="t">TEAM</div><div class="price">Hosted · per developer · in design with partners</div><ul><li>Organisation-wide rules for every repository</li><li>Receipt checks on private pull requests</li><li>Shared approvals inbox and exposure dashboard</li></ul><a href="#start" data-interest="Developer (Saktum Check)">Shape it with us →</a></div>
+    <div class="card tier hl"><div class="t">ENTERPRISE</div><div class="price">Annual self-hosted licence · design partners now</div><ul><li>Single sign-on, roles, high-availability gateway</li><li>Connectors to your GRC and SIEM tools</li><li>Support, long-term signed builds, security-review help</li><li>First pilots free; paid pilots from Q2 2027</li></ul><a href="/enterprise">Become a design partner →</a></div>
     <div class="card tier"><div class="t">PARTNERS</div><div class="price">Free kit</div><ul><li>Branded exposure assessments for clients</li><li>Help with your first one</li><li>No fees, no exclusivity</li></ul><a href="/partners">Partner kit →</a></div>
   </div>
 </div></section>
