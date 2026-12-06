@@ -175,6 +175,14 @@ main section[id],main div[id]{scroll-margin-top:112px}
 .srcs{margin:16px 0 0;padding-left:22px;color:var(--ink-2);font-size:14.5px}.srcs li{margin:8px 0;scroll-margin-top:120px}.srcs li:target{background:var(--accent-2);border-radius:6px}.srcs a{color:var(--accent);word-break:break-word}
 .checkme{margin-top:12px;font-size:14px;color:var(--ink-2)}
 .mkt{margin-top:16px}
+.fit{margin-top:22px;padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.fit-h h3{margin:6px 0 14px;font-size:21px}
+.fit-g{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.fit-c{padding:14px;border-radius:12px;background:var(--soft,var(--bg));display:flex;flex-direction:column;gap:4px}
+.fit-c b{font-size:15px}.fit-c span{font-size:13.5px;color:var(--ink-2);line-height:1.45}
+.fit-s{background:var(--accent-2);outline:2px solid var(--accent)}.fit-s b{color:var(--accent)}
+.fit-p{margin:14px 0 0;color:var(--ink-2);font-size:15px}
+@media (max-width:900px){.fit-g{grid-template-columns:1fr 1fr}.fit-s{grid-column:1/-1}}
 @media (max-width:900px){.evid{grid-template-columns:1fr}}
 @media (max-width:1000px){.stats{grid-template-columns:repeat(3,1fr)}.capmap{grid-template-columns:1fr 1fr}.five{grid-template-columns:1fr 1fr}}
 @media (max-width:900px){.three,.doors,.seats,.gates,.biz{grid-template-columns:1fr}.list2{grid-template-columns:1fr}.peel{padding:52px 0}}
@@ -186,7 +194,7 @@ main section[id],main div[id]{scroll-margin-top:112px}
 <main id="top">
 <div class="wrap hero">
   <div>
-    <div class="eyebrow">Trust for the agent economy</div>
+    <div class="eyebrow">The proof layer for AI agents</div>
     <h1>Every agent action checked, approved when risky, and proven.</h1>
     <p class="lede">AI agents now call tools, change data and spend money for people and companies. Saktum sits between the agents and their tools: it checks each action against the rules, asks a person when something is risky, and keeps proof anyone can verify.</p>
     <div class="ctas"><a class="btn primary" href="/demo">See it in 3 minutes</a><a class="btn" href="/free">Try it free</a></div>
@@ -242,6 +250,7 @@ main section[id],main div[id]{scroll-margin-top:112px}
         <li><b>The platforms agree it matters,</b> and each governs agents inside its own walls: Amazon Bedrock AgentCore, Microsoft Entra Agent ID<sup class="cite"><a href="#src-platforms" aria-label="Source 12">[12]</a></sup>. Agents cross those walls; trust has to as well.</li>
       </ul></div>
   </div>
+  <div class="fit" id="fit"><div class="fit-h"><span class="eyebrow" style="margin:0">Where Saktum fits</span><h3>A crowded market, with one seat empty</h3></div><div class="fit-g"><div class="fit-c"><b>Gateways</b><span>route agent calls and manage access</span></div><div class="fit-c"><b>Agent ops</b><span>run and tune agents, show what they did and cut what they cost</span></div><div class="fit-c"><b>Cloud platforms</b><span>govern agents inside their own walls</span></div><div class="fit-c"><b>Prompt security</b><span>screen what goes into and out of models</span></div><div class="fit-c fit-s"><b>Saktum</b><span>proves what each agent was allowed to do, who approved it and what it did, in records anyone can check</span></div></div><p class="fit-p">None of the others leaves proof a third party can verify without trusting the vendor. Saktum is that proof layer, and it works with all of them: next to your gateway, feeding your dashboards (receipts export to OpenTelemetry), across clouds and clients. <a href="/compare">Compare in detail →</a></p></div>
 </div></section>
 
 <section class="peel" id="picture"><div class="wrap">

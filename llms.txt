@@ -1,6 +1,8 @@
 # Saktum
 > The boundary layer for AI agents and the tools they call: no code changes, identity chained to accountable people, refusals that steer, and signed evidence counterparties and auditors can verify (Saktum receipts and TRACE records).
 
+Where Saktum fits: gateways route agent calls, agent ops platforms run and tune agents and show what they cost, cloud platforms govern agents inside their own walls, prompt security screens model input and output. Saktum is the proof layer that works with all of them: what each agent was allowed to do, who approved it and what it did, in signed records a third party can verify without trusting the vendor.
+
 - Product: Saktum Check, open source (Apache-2.0): https://github.com/soodhere/saktum-check (npm: saktum)
 - Govern a server your client already uses, in one command: npx -y saktum setup
 - Run centrally for many agents: saktum gateway serve --config gateway.json
