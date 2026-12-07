@@ -25,8 +25,9 @@ Where Saktum starts: engineering teams whose coding agents touch real repositori
 - What we learned checking 2,404 MCP servers: https://saktum.vercel.app/essays/what-we-learned-checking-2404-mcp-servers (In December we examined the MCP ecosystem agents depend on. The basics are in good shape. Readiness for autonomous agents is not.)
 - Approve the action, not the agent: https://saktum.vercel.app/essays/approve-the-action-not-the-agent (Human oversight works when people approve one specific action at the moment it matters, and when refusals help the agent correct itself.)
 
-## Free tools (v0.21)
+## Free tools (v0.22)
 - [Agent exposure assessment](/assess): `npx saktum exposure --html exposure.html` reads agent configuration only (starts nothing, calls nothing) and reports what agents can reach and what nothing governs; `--merge` combines machines; `--brand` for partners.
+- [Exposure check in your browser](/exposure-check): paste an MCP client configuration (Claude Desktop, Claude Code, Cursor, VS Code, Windsurf) and see the same findings and agent map as `npx saktum exposure`; runs in the browser, nothing uploaded.
 - [Rules for coding agents](/repos): `npx saktum rules init` adds .saktum/agents.yml and a Claude Code PreToolUse hook; blocks force pushes, data deletion and secret leaks; asks before pushes and deploys; signed receipts, one file per agent session in .saktum/receipts/; `saktum rules status` proves the hook blocks; `saktum receipts pr-summary .saktum/receipts` for pull requests.
 - [Safe settings for popular MCP servers](/servers): which tools to allow and which should ask first.
 - [Security questionnaire](/trust), [Partners](/partners), [Design-partner council](/council).
