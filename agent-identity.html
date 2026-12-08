@@ -30,12 +30,13 @@ npx saktum check --agent-card card.json --json --fail-on high   # in CI</pre>
 <h2>What it checks</h2><ul>
 <li><b>Brand claims:</b> a card naming a well-known company, served from a domain that is not that company's.</li>
 <li><b>Look-alike names:</b> near-misses and swapped characters, without flagging ordinary words.</li>
-<li><b>Transport:</b> a card or endpoint without TLS, an endpoint or provider on another domain.</li>
+<li><b>Transport:</b> a card or endpoint without TLS, an endpoint or provider on another domain (A2A 1.0 and 0.3 cards).</li>
 <li><b>Signatures:</b> JWS signatures over the canonical card, with keys from the signature header or a key set on the publisher's domain. A key carried only inside the card proves the card is unchanged, not who published it, and is reported as such.</li>
 <li><b>A grade from A to F</b>, with a fix for each finding.</li></ul>
 <h2>In front of every call</h2>
 <p>The A2A proxy can check the peer's card before forwarding anything. In warn mode the result goes into every signed receipt; in deny mode every call is refused while the card fails.</p>
 <pre>npx saktum a2a-proxy --upstream https://agent.example.com/a2a --verify-card deny --receipts a2a.jsonl</pre>
+<p>The proxy speaks A2A 1.0 and 0.3 over JSON-RPC, streams replies, and serves the peer's card with the proxy as its endpoint, so callers cannot go around it. Through the proxy, the official A2A conformance kit passes 87 of 88 JSON-RPC tests on its own sample agent; the one failure is the sample agent's own. <a href="https://github.com/soodhere/saktum-check/blob/main/docs/INTEROPERABILITY.md">Method and numbers →</a></p>
 <h2>Honest limits</h2><ul><li>It checks what the card claims and how it is served and signed. It does not call the agent or judge what the agent does.</li>
 <li>Few public cards are signed today, so most will show "not signed". That is the point: a signed card is the only thing that ties a card to its publisher.</li>
 <li>The list of well-known brands is short and public in the source; it is a check, not a registry.</li></ul>
