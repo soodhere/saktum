@@ -128,12 +128,12 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
   </ol>
   <h2>Sources</h2>
   <ul class="sources note" id="sources"></ul>
-  <p class="foot">An illustrative model for discussion, not a forecast or financial advice. Measured figures are counts of public repositories and packages, which approximate, rather than equal, the number of active servers. The keyword search on npm can include unrelated packages that share the term. On Saktum's own site the measured figures refresh daily; this copy uses the snapshot dated above.</p>
+  <p class="foot">An illustrative model for discussion, not a forecast or financial advice. Measured figures are counts of public repositories and packages, which approximate, rather than equal, the number of active servers. The keyword search on npm can include unrelated packages that share the term. The measured figures are a snapshot, dated above.</p>
 </div>
 
 <script>
 (() => {
-  // Snapshot of public data. On saktum's own site, /market-data.json (refreshed daily) replaces it.
+  // Snapshot of public data.
   let DATA = {
     asOf: "2026-10-25",
     metrics: [
@@ -306,11 +306,6 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
   renderMeasured();
   applyPreset("base");
 
-  // On Saktum's own site, a daily job publishes fresh measurements here. Anywhere else, the snapshot above is used.
-  fetch("market-data.json", { cache: "no-store" })
-    .then((r) => (r.ok ? r.json() : null))
-    .then((d) => { if (d && Array.isArray(d.metrics) && d.asOf) { DATA = d; renderMeasured(); compute(); } })
-    .catch(() => {});
 })();
 </script>
 <footer class="sk-foot"><div class="sk-in"><div class="sk-brand"><b>Saktum</b><span>Trust for the agent economy: every agent action checked, approved when risky, and proven.</span></div><nav class="sk-cols" aria-label="Footer"><div><h4>Products</h4><a href="/check">Saktum Check</a><a href="/assess">Exposure assessment</a><a href="/repos">Coding-agent rules</a><a href="/ui">Saktum UI</a><a href="/enterprise">Gateway and approvals</a><a href="/report">MCP Trust Census</a></div><div><h4>Start</h4><a href="/free">Free tools</a><a href="/demo">Demo</a><a href="/guide">Developer guide</a><a href="/learn">Academy</a><a href="/#pricing">Pricing</a></div><div><h4>Trust</h4><a href="/security">Security</a><a href="/trust">Security questionnaire</a><a href="/verify">Verify it yourself</a><a href="https://soodhere.github.io/saktum-index/adoption/">Open numbers</a></div><div><h4>Company</h4><a href="/story">Story</a><a href="/partners">Partners</a><a href="/council">Council</a><a href="/essays/">Essays</a><a href="/#start" id="mailLink">Contact</a></div></nav></div><div class="sk-bottom"><a href="https://github.com/soodhere/saktum-check">GitHub</a><a href="/#roadmap">Roadmap</a><a href="/servers">Safe server settings</a><a href="/troubleshooting">Troubleshooting</a><a href="/privacy">Privacy</a><span>Open source (Apache-2.0)</span></div></footer></body>
