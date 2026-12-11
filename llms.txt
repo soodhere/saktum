@@ -41,3 +41,4 @@ Where Saktum starts: engineering teams whose coding agents touch real repositori
 
 ## Vision
 Saktum (Sanskrit sakshi, witness + Latin factum, deed: a witnessed deed) is the trust layer for the agent economy. It works at the three gates where trust is decided: build (test and grade tools in CI), buy (passports, a public trust ledger, evidence for procurement) and run (identity, rules, approvals and a signed receipt on every call). Long form: /depth.
+- [Evidence map: AIUC-1 and coding agents](https://saktum.vercel.app/evidence-map): what Saktum v0.24 produces for each AIUC-1 control coding agents are asked about. Evidence, not certification.
