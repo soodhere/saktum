@@ -30,5 +30,12 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/report-2026-11",
+      "destination": "https://soodhere.github.io/saktum-index/2026-11.html",
+      "permanent": true
+    }
   ]
 }
