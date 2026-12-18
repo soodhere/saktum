@@ -62,7 +62,7 @@ function run(){
     a.parts.forEach(function(p){h+='<div title="'+esc(p.why)+'" style="flex:1 1 120px;min-width:105px;border:2px solid '+COL[p.status]+';border-radius:10px;padding:8px;opacity:'+(p.status==="none"?0.5:1)+'"><b style="color:'+COL[p.status]+'">'+(p.status==="exposed"?"✗":p.status==="ok"?"✓":"–")+' '+esc(p.part)+'</b><br><small>'+esc(p.why)+'</small></div>';});
     h+='</div></div>';});
   r.findings.forEach(function(f){h+='<div class="card"><span class="pill" style="background:'+(f.severity==="high"?"#fde8e8":f.severity==="medium"?"#fff4e0":"var(--accent-2)")+';color:'+(f.severity==="high"?"#c62828":f.severity==="medium"?"#8a5a00":"var(--accent)")+'">'+esc(f.severity)+'</span> <b>'+esc(f.title)+'</b><p class="muted" style="margin:6px 0">'+esc(f.meaning)+'</p><p style="margin:6px 0"><b>Fix:</b> '+esc(f.fix)+'</p><ul>'+f.items.slice(0,8).map(function(i){return '<li><code>'+esc(i)+'</code></li>'}).join("")+'</ul></div>';});
-  h+='<p class="muted">Checked in your browser by Saktum '+'0.25.0'+' (open source). Capabilities are guessed from server names; <code>npx saktum scan-config --yes</code> reads the real tool definitions.</p>';
+  h+='<p class="muted">Checked in your browser by Saktum '+'0.26.0'+' (open source). Capabilities are guessed from server names; <code>npx saktum scan-config --yes</code> reads the real tool definitions.</p>';
   out.innerHTML=h; out.scrollIntoView({behavior:"smooth",block:"start"});
 }
 })();

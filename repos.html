@@ -65,7 +65,7 @@ npx saktum model approve claude-opus-4-1 --by "Asha"   # signed; commit .saktum/
 <pre>npx saktum receipts pr-summary .saktum/receipts</pre>
 <div class="card"><b>Agent work receipt</b><p class="muted" style="margin:6px 0">42 agent action(s): <b>1 blocked</b>, <b>3 sent to a person</b> (2 approved and ran), the rest within the repository rules.<br>Integrity: verified · Most used: Edit ×18, Bash ×14, Read ×10<br>Blocked: Bash: git push --force</p></div>
 <p>Or check it in CI. The job fails if a receipt was changed:</p>
-<pre>- uses: soodhere/saktum-check@v0.25.0
+<pre>- uses: soodhere/saktum-check@v0.26.0
   with:
     rules: "true"
     receipts: ".saktum/receipts"</pre>
