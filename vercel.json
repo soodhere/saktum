@@ -36,6 +36,21 @@
       "source": "/report-2026-11",
       "destination": "https://soodhere.github.io/saktum-index/2026-11.html",
       "permanent": true
+    },
+    {
+      "source": "/council",
+      "destination": "/pilot#council",
+      "permanent": true
+    },
+    {
+      "source": "/microsoft",
+      "destination": "/compare#microsoft",
+      "permanent": true
+    },
+    {
+      "source": "/trust-network",
+      "destination": "/verify#network",
+      "permanent": false
     }
   ]
 }

@@ -45,3 +45,4 @@ Saktum (Sanskrit sakshi, witness + Latin factum, deed: a witnessed deed) is the 
 - [Wrapped](https://saktum.vercel.app/wrapped): `npx saktum wrapped` turns Claude Code and Codex history into a shareable year in review; counts only, nothing uploaded.
 - [Agent files check](https://saktum.vercel.app/agent-files-check): check a CLAUDE.md, AGENTS.md, Cursor rule or SKILL.md for planted instructions, in the browser.
 - [The two-minute story](https://saktum.vercel.app/story): Saktum explained as a story: one agent, one bad night, and five layers of trust.
+- [Trust others can check](https://saktum.vercel.app/verify#network): Grade, Assurance (L1 self-tested to L4 continuously verified, computed from the public ledger) and Track record; independent reproduction, fair findings, dispute panels, sponsored testing as labelled evidence, and receipts two companies sign. Saktum never holds or moves money.
