@@ -23,6 +23,23 @@ footer.sk-foot .sk-legal{max-width:1100px;margin:20px auto 0;font-size:12.5px}
 <h3>1. Check it</h3><div class="cmd" id="c1"></div><p class="muted">Conformance, security, sign-in, agent readiness and a risk tier (R0 to R4), with fixes for anything that fails.</p>
 <h3>2. Draft its governance</h3><div class="cmd" id="c2"></div><p class="muted">For every tool: what it does and how risky it is, with the evidence, a suggested autonomy, and blanks for the decisions only you can make.</p>
 <h3>3. Put it behind Saktum</h3><div class="cmd" id="c3"></div><p class="muted">Every call is decided before it runs, with a signed receipt. Ready-made setups for Claude Desktop, Cursor and VS Code are in the <a href="https://github.com/soodhere/saktum-check/tree/main/starters">starters</a>.</p>
+<style>.six{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}.six .card{padding:14px 16px}.six b{display:block;margin-bottom:4px}.six span{font-size:14px;color:var(--ink-2)}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}.three .card{padding:16px 18px}.three p{margin:6px 0 0;font-size:15px}@media (max-width:760px){.six,.three{grid-template-columns:1fr}}</style>
+<section id="beyond" style="margin-top:34px"><h2>Not a scanner: a record of who checked</h2>
+<p>Any scanner can tell you what it found. Saktum keeps a signed record of <b>who ran which checks, when, and whether someone independent got the same result</b>, and the checks themselves are open: run ours, add your own.</p>
+<h3>31 checks in six areas, not one list</h3>
+<div class="six">
+<div class="card"><b>Security · 6</b><span>Hidden instructions to the agent, invisible text, leaked secrets, errors that expose internals</span></div>
+<div class="card"><b>Sign-in · 6</b><span>HTTPS, OAuth metadata with PKCE, how missing and invalid tokens are refused</span></div>
+<div class="card"><b>Conformance · 6</b><span>Follows the MCP protocol: handshake, tool lists, valid schemas, errors</span></div>
+<div class="card"><b>Behaviour · 4</b><span>Tools answer, return what they declare, reject bad input and keep working</span></div>
+<div class="card"><b>Performance · 4</b><span>Start-up, latency, memory and behaviour with 20 callers at once</span></div>
+<div class="card"><b>Agent experience · 5</b><span>Context cost, usable descriptions, client fit, safe retries for tools that move money</span></div></div>
+<p class="muted">Risk lists such as the OWASP Top 10 for LLM applications and for agentic applications are mapped as evidence, item by item (<code>saktum evidence --framework owasp-asi</code>); they are what to worry about, and these are the tests.</p>
+<div class="three">
+<div class="card"><b>Bring your own checks</b><p>A check pack is a plain file. Add your bank's policy or your firm's validation steps and run them the same way: <code>saktum check --packs ./our-packs -- &lt;server&gt;</code>.</p></div>
+<div class="card"><b>Others can rerun it</b><p>Anyone can repeat the same checks and sign the result; the record shows who, and whether they agreed (<a href="/verify#network">assurance</a>).</p></div>
+<div class="card"><b>A record, not a snapshot</b><p>Results add up over time into a track record buyers check themselves, without trusting the publisher or us.</p></div></div>
+</section>
 <div class="steps3" style="margin-top:20px"><a class="card" href="https://soodhere.github.io/saktum-index/passports/" style="text-decoration:none;color:var(--ink)"><b>Passport gallery</b><p class="muted">Servers whose maintainers published a verified passport.</p></a><a class="card" href="/maturity" style="text-decoration:none;color:var(--ink)"><b>How servers are graded</b><p class="muted">The maturity model, L1 to L5, and its method.</p></a><a class="card" href="https://github.com/soodhere/saktum-check/blob/main/docs/RECEIPTS-SPEC.md" style="text-decoration:none;color:var(--ink)"><b>Receipt format</b><p class="muted">Emit Saktum receipts from your own gateway; check them with <code>receipts conform</code>.</p></a></div></main>
 <script>
 "use strict";
