@@ -190,7 +190,7 @@ main section[id],main div[id]{scroll-margin-top:112px}
 .stg td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink-2)}.stg td b{color:var(--ink)}.stg td.w{white-space:nowrap;color:var(--ink)}
 @media (max-width:700px){.stg thead{display:none}.stg tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.stg td{display:block;border:0;padding:2px 0}.stg td.w{color:var(--accent);font-weight:600}}
 .dp{margin:12px 0 0;font-size:15px}.dp a{color:var(--accent);font-weight:600;text-decoration:none}.dp a:hover{text-decoration:underline}
-.beach{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}.beach h3{margin:10px 0 12px}
+.beach{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:20px}.beach h3{margin:10px 0 12px}
 .beach dl{margin:0}.beach dt{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-top:12px}.beach dd{margin:4px 0 0;color:var(--ink-2)}
 .beach code{display:inline-block;margin-top:6px}
 .then{margin-top:18px;color:var(--ink-2);max-width:900px}.then b{color:var(--ink)}
@@ -297,9 +297,9 @@ main#top::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:-60p
   <div>
     <div class="eyebrow">AI agent governance · open source · self-hosted</div>
     <h1>Govern every AI agent in your company, <span class="grad">and prove what each one did.</span></h1>
-    <p class="lede">Rules every agent follows, a person's approval when an action is risky, one switch that pauses them all, and a signed record of every action that auditors, security teams and partners verify themselves, without trusting us. We start where agents already touch real systems: <b>the coding agents in your repositories.</b></p>
-    <p class="fw"><span>Evidence mapped to</span><a href="/evidence-map"><b>AIUC-1</b></a><a href="/review-pack"><b>NIST AI RMF</b></a><a href="/review-pack"><b>ISO/IEC 42001</b></a><a href="/review-pack"><b>EU AI Act</b></a><small>Evidence for these frameworks, item by item. Not a certification.</small></p>
-    <div class="ctas"><a class="btn primary" href="/pilot">Security and compliance: plan a pilot</a><a class="btn" href="/story">The two-minute story</a></div>
+    <p class="lede">Rules every agent follows, a person's approval when an action is risky, and a signed record of every action that auditors, regulators and partners verify themselves, without trusting us. For the teams who must show <b>who checked it besides the vendor</b>: model risk, third-party risk and security.</p>
+    <p class="fw"><span>Evidence mapped to</span><a href="/evidence-map"><b>AIUC-1</b></a><a href="/review-pack"><b>NIST AI RMF</b></a><a href="/review-pack"><b>ISO/IEC 42001</b></a><a href="/review-pack"><b>EU AI Act</b></a><a href="/evidence-map#where"><b>OSFI E-23</b></a><small>Evidence for these frameworks, item by item. Not a certification.</small></p>
+    <div class="ctas"><a class="btn primary" href="/pilot">Risk and security: plan a pilot</a><a class="btn" href="/story">The two-minute story</a></div>
     <div class="devline"><span>Developers: try it in ten seconds, nothing to install</span><div class="copybox hero-cmd"><span>npx saktum wrapped</span></div><a href="/wrapped">your agent's year in one card →</a></div>
     <p class="works"><span>Works with</span><b>Claude Code</b><b>Codex</b><b>Cursor</b><b>Copilot</b><b>Windsurf</b><b>Gemini CLI</b><b>any MCP client</b><b>GitHub Actions</b><small>Rules and receipts: Claude Code, Cursor and git. History: Claude Code and Codex. Beyond coding: a self-hosted gateway for agents and MCP servers.</small></p>
     <div class="jump"><span>Jump to what you care about:</span><a href="#doors">Security and GRC</a><a href="#doors">Engineering</a><a href="#vision">Investor</a><a href="#try">Tool maker</a><a href="#partners">Partner</a></div>
@@ -481,28 +481,33 @@ io.observe(fig);
 </div></section>
 
 <section class="peel" id="beachhead"><div class="wrap">
-  <div class="eyebrow">Where we start</div><h2>Two teams have this problem today</h2>
-  <p class="sub">The vision is the whole agent economy. The start is narrow: the people already letting agents touch real systems, who need a safe way to say yes.</p>
+  <div class="eyebrow">Where we start</div><h2>Three teams have this problem today</h2>
+  <p class="sub">The vision is the whole agent economy. The start is narrow: the people who must answer for what agents do, and who need evidence that holds up outside their own walls.</p>
   <div class="beach">
-    <div class="card"><span class="pill">Security teams</span><h3>Asked to approve MCP servers and agents</h3>
-      <dl><dt>The pain</dt><dd>No inventory of what agents can reach, no way to approve a tool with conditions, and no record that holds up in an audit.</dd>
-      <dt>First value, free</dt><dd>An exposure assessment the team runs itself in about 10 minutes: no vendor access, no agent to deploy, nothing uploaded. Plus safe settings for popular servers and grades for any server. <code>npx saktum exposure</code></dd>
-      <dt>What they pay for</dt><dd>A self-hosted gateway with approvals, identity-provider users, evidence mapped to their frameworks, and support.</dd></dl>
-      <a class="next" href="/assess">Exposure assessment →</a></div>
-    <div class="card"><span class="pill">Engineering teams</span><h3>Coding agents with access to real repositories</h3>
-      <dl><dt>The pain</dt><dd>Agents can force-push, read secrets, drop tables and deploy. Today the only safeguard is a person watching.</dd>
-      <dt>First value, free</dt><dd>First, see what your agent already did: <code>npx saktum replay</code>. Then one rules file every agent in the repository follows, a test that proves it blocks, and a signed receipt on every agent commit. <code>npx saktum rules init</code></dd>
-      <dt>What they pay for</dt><dd>The same rules across every repository and developer, a shared approvals inbox and a receipts vault for audits.</dd></dl>
+    <div class="card"><span class="pill">Model risk and third-party risk</span><h3>Asked to show independent review of AI</h3>
+      <dl><dt>The pain</dt><dd>Agents run on AI models, and the tools they call come from suppliers. Rules such as OSFI E-23 (from May 2027) expect an inventory, review independent of whoever built or bought them, and monitoring, and the vendor's own logs are the vendor's word.</dd>
+      <dt>First value, free</dt><dd>An inventory of agents and what they can reach, run inside your network with nothing uploaded, and evidence mapped item by item to the rules you answer to. <code>npx saktum exposure</code></dd>
+      <dt>What they pay for</dt><dd>Evidence packs for model-risk and supplier reviews, independent reruns of each tool's checks, and support.</dd></dl>
+      <a class="next" href="/evidence-map#where">Where your evidence applies →</a></div>
+    <div class="card"><span class="pill">Companies selling agents to banks</span><h3>Asked "who checked it besides you?"</h3>
+      <dl><dt>The pain</dt><dd>Every bank's security and supplier review starts from zero, and a vendor cannot certify itself.</dd>
+      <dt>First value, free</dt><dd>A grade for every tool, a passport, and a trust page buyers verify themselves; others can rerun the checks, and the record shows who. <code>npx saktum check -- your-server</code></dd>
+      <dt>What they pay for</dt><dd>Independent reruns and reviews their customers accept, and a trust centre kept current from signed evidence.</dd></dl>
+      <a class="next" href="/verify#network">Trust others can check →</a></div>
+    <div class="card"><span class="pill">Security and engineering</span><h3>Agents with access to real systems</h3>
+      <dl><dt>The pain</dt><dd>Agents can force-push, read secrets and deploy; MCP servers arrive without review. Today the safeguard is a person watching.</dd>
+      <dt>First value, free</dt><dd>See what your agent already did: <code>npx saktum replay</code>. Then one rules file every agent follows, approvals for risky actions and a signed receipt on every agent commit. <code>npx saktum rules init</code></dd>
+      <dt>What they pay for</dt><dd>A self-hosted gateway with approvals and identity-provider users, the same rules everywhere, and a receipts vault for audits.</dd></dl>
       <a class="next" href="/repos">Rules for coding agents →</a></div>
   </div>
-  <p class="then"><b>Also early: AI vendors selling to enterprises.</b> A company shipping an agent or MCP server to enterprise customers can hand their security review a passport, a security packet and signed evidence, instead of starting every questionnaire from zero.</p>
+  <p class="then"><b>Keep what you have.</b> Saktum adds to your platforms and logs; it doesn't replace them. <a href="/compare#why-not">Why not Microsoft, the AI labs or the clouds?</a></p>
   <p class="then"><b>Then the network:</b> when buyers ask for proof, tool makers publish passports; every governed agent makes those passports worth more, and agents trading across companies need exactly this record. That is the path from a free tool to the trust layer.</p>
 </div></section>
 
 <section class="peel alt" id="built"><div class="wrap">
   <div class="eyebrow">Depth, already built</div><h2>Not a slide deck: working, open-source software</h2>
   <p class="sub">Built in the open since November, every release tested on Windows, macOS and Linux. Each item below runs today from one command line; hosted versions arrive with design partners.</p>
-  <div class="stats"><div><b>v0.27</b><span>public since 17 Nov 2026</span></div><div><b>398</b><span>automated tests</span></div><div><b>82</b><span>commands, 187 with subcommands</span></div><div><b>31</b><span>checks in 6 test packs</span></div><div><b>38</b><span>formats, each with a JSON Schema</span></div><div><b>11</b><span>frameworks mapped</span></div></div>
+  <div class="stats"><div><b>v0.27</b><span>public since 17 Nov 2026</span></div><div><b>398</b><span>automated tests</span></div><div><b>82</b><span>commands, 187 with subcommands</span></div><div><b>31</b><span>checks in 6 test packs</span></div><div><b>48</b><span>formats, each with a JSON Schema</span></div><div><b>13</b><span>frameworks mapped</span></div></div>
   <div class="capmap">
     <div class="card"><div class="k">DISCOVER</div><h3>Know what to trust</h3><p>Before anything runs.</p><div class="caps"><a href="/check">Trust grades and fixes</a><a href="/check">Look-alike and cost warnings</a><a href="/guide">Drafts from real tool behaviour</a><a href="/assess">Exposure assessment</a><a href="/report">Census of 2,404 servers</a><a href="/maturity">Maturity model</a><a href="/servers">Safe settings for 22 servers</a></div></div>
     <div class="card"><div class="k">GOVERN</div><h3>Decide before it runs</h3><p>On every call.</p><div class="caps"><a href="/guide">Owner-signed mandates</a><a href="/enterprise">Proxy and self-hosted gateway</a><a href="/enterprise">One- and two-person approvals</a><a href="/guide">Cedar policies and flow rules</a><a href="/repos">Rules for coding agents</a><a href="/enterprise">Identity-provider users</a><a href="/troubleshooting">Breaker and quarantine</a><a href="/guide">Agent-to-agent governance</a></div></div>
