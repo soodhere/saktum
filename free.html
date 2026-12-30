@@ -27,18 +27,18 @@ td code,li code,p code{font-size:13px;background:var(--soft);padding:1px 5px;bor
 <p class="lede">Free things that help on day one. Each runs on your machine or in your browser, and each shows you something you can act on today.</p>
 <style>.paths{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0 30px}.paths .card{padding:20px 22px}.paths ol{margin:10px 0 0;padding-left:20px}.paths li{margin:12px 0;font-size:15px}.paths li b{display:block}.paths code{white-space:normal;word-break:break-word}.paths .t{float:right;font-size:12.5px;color:var(--ink-2);font-weight:600}@media (max-width:760px){.paths{grid-template-columns:1fr}}</style>
 <section id="paths"><h2>Pick your side: three steps each</h2>
-<p>Everything below runs on your machine. No account, no sales call, nothing uploaded unless you choose to publish.</p>
+<p>Everything below runs on your machine. No account, no sales call, nothing uploaded unless you choose to publish. Not sure which side you are? <code>npx saktum start</code> works it out and walks you through.</p>
 <div class="paths">
 <div class="card"><span class="pill">I build MCP servers and tools</span><ol>
-<li><span class="t">2 min</span><b>Check your server</b>A grade and a fix for each finding. <code>npx saktum check -- &lt;command that starts your server&gt;</code> (or its https URL)</li>
-<li><span class="t">15 min</span><b>Say what each tool does</b>Reads, writes, can't be undone, moves money. Saktum uses it to suggest sensible rules to the teams using your tools, instead of guessing. <code>npx saktum bindings -- &lt;server&gt;</code>, then sign it with <code>saktum manifest create</code></li>
-<li><span class="t">10 min</span><b>Publish your passport and keep it current</b>Add the GitHub Action to re-check every release, then submit your signed result to the public index: you submit it, Saktum never posts for you. A passport page and a README badge follow.</li></ol>
+<li><span class="t">2 min</span><b>Check your server</b>A grade and a fix for each finding. <code>npx saktum check --key publisher.json --out result.json -- &lt;command that starts your server&gt;</code> (or its https URL)</li>
+<li><span class="t">15 min</span><b>Say what each tool does</b>Reads, writes, can't be undone, moves money. Teams using your tools then get approvals only where you declare them, instead of guessing. <code>npx saktum bindings -- &lt;server&gt;</code>, then sign it with <code>saktum manifest create</code></li>
+<li><span class="t">10 min</span><b>Publish your passport and keep it current</b><code>npx saktum publish result.json --ownership repo:&lt;owner&gt;/&lt;repo&gt;</code> makes the attestation and a README badge, and prints the submission to the public index: you send it, Saktum never posts for you. Add the GitHub Action to re-check every release.</li></ol>
 <p class="muted" style="margin-top:10px">Next: invite others to rerun your checks (<a href="/verify#network">independent assurance</a>). <a href="/check">More on checking →</a></p></div>
 <div class="card"><span class="pill">I run AI agents</span><ol>
 <li><span class="t">1 min</span><b>See what your agent already did</b>From your Claude Code and Codex history, read locally. <code>npx saktum replay</code></li>
 <li><span class="t">2 min</span><b>See what your agents can reach</b>Every MCP server and tool your agents are set up to use, with what each can touch. <code>npx saktum exposure</code></li>
-<li><span class="t">5 min</span><b>Turn on one set of rules, watching first</b><code>npx saktum rules init</code>, then set <code>mode: observe</code> in <code>.saktum/agents.yml</code>: it records what would have been stopped and blocks nothing. Enforce the few rules the evidence supports a week later.</li></ol>
-<p class="muted" style="margin-top:10px">Next: hand the evidence to your risk team (<a href="/evidence-map">evidence map</a>). <a href="/repos">More on rules for agents →</a></p></div></div></section>
+<li><span class="t">5 min</span><b>Turn on one set of rules, watching first</b><code>npx saktum rules init --observe</code> records what would have been stopped and blocks nothing; add <code>--from</code> with your tools' declarations for approvals only where they matter. A week later, <code>npx saktum rules suggest</code> says which few rules to enforce.</li></ol>
+<p class="muted" style="margin-top:10px">Next: <code>npx saktum report --week</code>, a one-page summary for your manager or risk team (<a href="/evidence-map">evidence map</a>). <a href="/repos">More on rules for agents →</a></p></div></div></section>
 <h2>More free tools</h2>
 <div class="doors">
 <a class="card" href="/wrapped"><span class="pill">New · one command</span><p><b>Your coding agent's year, wrapped</b></p><p class="muted">A shareable card from Claude Code and Codex history: actions, busiest day, risky moments, what rules would have stopped. Counts only; nothing uploaded.</p><code>npx saktum wrapped</code></a>
